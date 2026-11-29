@@ -796,13 +796,13 @@ http://webradio.classicfm.dk/classichorsens
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Ecuador",Ecuador
 #EXTGRP:Ecuador
 
-#EXTINF:-1 tvg-id="Ecuador_0" tvg-name="La tukka Ec" tvg-logo="" group-title="Ecuador",La tukka Ec
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://grupomundodigital.com:8673/live
-
-#EXTINF:-1 tvg-id="Ecuador_1" tvg-name="Radio La Otra - 91.3 FM" tvg-logo="" group-title="Ecuador",Radio La Otra - 91.3 FM
+#EXTINF:-1 tvg-id="Ecuador_0" tvg-name="Radio La Otra - 91.3 FM" tvg-logo="" group-title="Ecuador",Radio La Otra - 91.3 FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://laotrafm.makrodigital.com/stream/laotrafmquito
+
+#EXTINF:-1 tvg-id="Ecuador_1" tvg-name="La tukka Ec" tvg-logo="" group-title="Ecuador",La tukka Ec
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://grupomundodigital.com:8673/live
 
 #EXTINF:-1 tvg-id="Ecuador_2" tvg-name="Radio Canela Pichincha" tvg-logo="" group-title="Ecuador",Radio Canela Pichincha
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1236,13 +1236,13 @@ http://tuner.country108.com/;
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://streams.br.de/b5aktuell_2.m3u
 
-#EXTINF:-1 tvg-id="Germany_18" tvg-name="WDR 2 Rheinland" tvg-logo="https://www1.wdr.de/resources-v5.139.1/img/favicon/apple-touch-icon.png" group-title="Germany",WDR 2 Rheinland
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://wdr-wdr2-rheinland.icecast.wdr.de/wdr/wdr2/rheinland/mp3/128/stream.mp3
-
-#EXTINF:-1 tvg-id="Germany_19" tvg-name="80s80s Radio" tvg-logo="https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png" group-title="Germany",80s80s Radio
+#EXTINF:-1 tvg-id="Germany_18" tvg-name="80s80s Radio" tvg-logo="https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png" group-title="Germany",80s80s Radio
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://streams.80s80s.de/web/mp3-192/play.m3u
+
+#EXTINF:-1 tvg-id="Germany_19" tvg-name="WDR 2 Rheinland" tvg-logo="https://www1.wdr.de/resources-v5.139.1/img/favicon/apple-touch-icon.png" group-title="Germany",WDR 2 Rheinland
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://wdr-wdr2-rheinland.icecast.wdr.de/wdr/wdr2/rheinland/mp3/128/stream.mp3
 
 #EXTINF:-1 tvg-id="Germany_20" tvg-name="Reggae Radio Rastamusic.com" tvg-logo="https://static.wixstatic.com/media/a09246_33fe4aef6e5f4f17b605a8d8645ff015%7emv2.png/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/a09246_33fe4aef6e5f4f17b605a8d8645ff015%7emv2.png" group-title="Germany",Reggae Radio Rastamusic.com
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1412,13 +1412,13 @@ http://wdr-wdr3-live.icecast.wdr.de/wdr/wdr3/live/mp3/128/stream.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts
 
-#EXTINF:-1 tvg-id="Germany_62" tvg-name="- 0 N - 2000s on Radio" tvg-logo="https://www.0nradio.com/logos/0n-2000s_600x600.jpg" group-title="Germany",- 0 N - 2000s on Radio
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://0n-2000s.radionetz.de/0n-2000s.mp3
-
-#EXTINF:-1 tvg-id="Germany_63" tvg-name="Klassik Radio - Live" tvg-logo="https://klassikradio.de/img/ms-mediumtile.png" group-title="Germany",Klassik Radio - Live
+#EXTINF:-1 tvg-id="Germany_62" tvg-name="Klassik Radio - Live" tvg-logo="https://klassikradio.de/img/ms-mediumtile.png" group-title="Germany",Klassik Radio - Live
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://live.streams.klassikradio.de/klassikradio-deutschland/stream/mp3
+
+#EXTINF:-1 tvg-id="Germany_63" tvg-name="- 0 N - 2000s on Radio" tvg-logo="https://www.0nradio.com/logos/0n-2000s_600x600.jpg" group-title="Germany",- 0 N - 2000s on Radio
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://0n-2000s.radionetz.de/0n-2000s.mp3
 
 #EXTINF:-1 tvg-id="Germany_64" tvg-name="Deutschlandfunk Kultur | DLF | MP3 128k" tvg-logo="https://www.deutschlandfunkkultur.de/static/img/deutschlandfunk_kultur/icons/apple-touch-icon-128x128.png" group-title="Germany",Deutschlandfunk Kultur | DLF | MP3 128k
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
