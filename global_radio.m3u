@@ -1114,13 +1114,13 @@ http://stream.chantefrance.com/cf-emotion
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.radiofrance.fr/fiprock-hifi.aac
 
-#EXTINF:-1 tvg-id="France_41" tvg-name="Alternative Radio" tvg-logo="" group-title="France",Alternative Radio
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://www.radioking.com/play/alternative-radio-1
-
-#EXTINF:-1 tvg-id="France_42" tvg-name="Chante France 60's" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France 60's
+#EXTINF:-1 tvg-id="France_41" tvg-name="Chante France 60's" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France 60's
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.chantefrance.com/cf-60
+
+#EXTINF:-1 tvg-id="France_42" tvg-name="Alternative Radio" tvg-logo="" group-title="France",Alternative Radio
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://www.radioking.com/play/alternative-radio-1
 
 #EXTINF:-1 tvg-id="France_43" tvg-name="Skyrock Klassics" tvg-logo="https://skyrock.fm/favicon.ico" group-title="France",Skyrock Klassics
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1276,13 +1276,13 @@ http://mp3.ffh.de/ffhchannels/hq80er.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://streams.90s90s.de/techno/mp3-192/radiode/
 
-#EXTINF:-1 tvg-id="Germany_29" tvg-name="Hit Radio FFH - Eurodance" tvg-logo="" group-title="Germany",Hit Radio FFH - Eurodance
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://streams.ffh.de/ffhchannels/mp3/hqeurodance.m3u
-
-#EXTINF:-1 tvg-id="Germany_30" tvg-name="Laut.FM 1000 Oldies" tvg-logo="http://1000oldies.de/apple-icon-120x120.png" group-title="Germany",Laut.FM 1000 Oldies
+#EXTINF:-1 tvg-id="Germany_29" tvg-name="Laut.FM 1000 Oldies" tvg-logo="http://1000oldies.de/apple-icon-120x120.png" group-title="Germany",Laut.FM 1000 Oldies
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://1000oldies.stream.laut.fm/1000oldies?t302=2018-01-16_15-40-29&uuid=37780fea-d865-4439-9a4a-66f3ec1715a0
+
+#EXTINF:-1 tvg-id="Germany_30" tvg-name="Hit Radio FFH - Eurodance" tvg-logo="" group-title="Germany",Hit Radio FFH - Eurodance
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://streams.ffh.de/ffhchannels/mp3/hqeurodance.m3u
 
 #EXTINF:-1 tvg-id="Germany_31" tvg-name="- 0 N - 90s on Radio" tvg-logo="https://www.0nradio.com/logos/0n-90s_600x600.jpg" group-title="Germany",- 0 N - 90s on Radio
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1943,6 +1943,10 @@ http://dal4.ir.enationfm.stream:8308/;
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://radio.gachsaran.org/gach
 
+#EXTINF:-1 tvg-id="Islamic Republic Of Iran_18" tvg-name="Radio Yar Plus2" tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/uqBFFhHClAuDfVunuQIJoSXPy3OlnXHUGEyXhzY-vqU/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMWNjYzgzNTQtOWFkYi00ZjJjLTg4NmUtZmU4YzA5MDhiMWM5L2ltYWdlLz91PTE3NTc2MTE4MzkwMDA.webp" group-title="Islamic Republic Of Iran",Radio Yar Plus2
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://stream-163.zeno.fm/yxemzpoaocavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5eGVtenBvYW9jYXZ2IiwiaG9zdCI6InN0cmVhbS0xNjMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InhKNHZlRTRtVFFPQTZ6RWJwMy1MOXciLCJpYXQiOjE3NTc2MzE3MDEsImV4cCI6MTc1NzYzMTc2MX0.KyIREwfc-nOvruWM_wiFaNS-xCgh1CfF2i8PE-xSm9E
+
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Israel",Israel
 #EXTGRP:Israel
 
@@ -1961,13 +1965,13 @@ https://api.bynetcdn.com/Redirector/glz/glglz/ICE-LIVE
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Italy",Italy
 #EXTGRP:Italy
 
-#EXTINF:-1 tvg-id="Italy_0" tvg-name="Rai Radio 1" tvg-logo="https://www.rai.it/cropgd/560x292/dl/img/2019/01/07/1280x720_1546854278675_conferenza%20radio1.jpg" group-title="Italy",Rai Radio 1
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://icestreaming.rai.it/1.mp3
-
-#EXTINF:-1 tvg-id="Italy_1" tvg-name="Radio Armisa" tvg-logo="https://armisa.it/assets/favicon/android-chrome-512x512.png" group-title="Italy",Radio Armisa
+#EXTINF:-1 tvg-id="Italy_0" tvg-name="Radio Armisa" tvg-logo="https://armisa.it/assets/favicon/android-chrome-512x512.png" group-title="Italy",Radio Armisa
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://onair.armisa.it/listen/armisa/radio.mp3
+
+#EXTINF:-1 tvg-id="Italy_1" tvg-name="Rai Radio 1" tvg-logo="https://www.rai.it/cropgd/560x292/dl/img/2019/01/07/1280x720_1546854278675_conferenza%20radio1.jpg" group-title="Italy",Rai Radio 1
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://icestreaming.rai.it/1.mp3
 
 #EXTINF:-1 tvg-id="Italy_2" tvg-name="Virgin Radio Classic Rock" tvg-logo="" group-title="Italy",Virgin Radio Classic Rock
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -2461,13 +2465,13 @@ https://whmsonic.radio.gov.pk:7003/stream
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://162.244.80.118:4900/stream.mp3?ver=604498
 
-#EXTINF:-1 tvg-id="Pakistan_5" tvg-name="FM 100 Pakistan Karachi" tvg-logo="http://fm100pakistan.com/favicon.ico" group-title="Pakistan",FM 100 Pakistan Karachi
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://162.244.80.118:3024/stream.mp3?ver=349829
-
-#EXTINF:-1 tvg-id="Pakistan_6" tvg-name="Radio Pakistan Lahore News and Current Affair AM 1332 KHZ" tvg-logo="" group-title="Pakistan",Radio Pakistan Lahore News and Current Affair AM 1332 KHZ
+#EXTINF:-1 tvg-id="Pakistan_5" tvg-name="Radio Pakistan Lahore News and Current Affair AM 1332 KHZ" tvg-logo="" group-title="Pakistan",Radio Pakistan Lahore News and Current Affair AM 1332 KHZ
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12
+
+#EXTINF:-1 tvg-id="Pakistan_6" tvg-name="FM 100 Pakistan Karachi" tvg-logo="http://fm100pakistan.com/favicon.ico" group-title="Pakistan",FM 100 Pakistan Karachi
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://162.244.80.118:3024/stream.mp3?ver=349829
 
 #EXTINF:-1 tvg-id="Pakistan_7" tvg-name="FM 93 Rawalpindi" tvg-logo="" group-title="Pakistan",FM 93 Rawalpindi
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -2642,13 +2646,13 @@ http://195.150.20.8/HIPHOP
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://s2.radioparty.pl:8040/energy2000
 
-#EXTINF:-1 tvg-id="Poland_32" tvg-name="Minimal Mix Radio" tvg-logo="" group-title="Poland",Minimal Mix Radio
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://minimalmix.com/minimalmixradio.m3u
-
-#EXTINF:-1 tvg-id="Poland_33" tvg-name="Radioparty.pl" tvg-logo="http://radioparty.pl/favicon.ico" group-title="Poland",Radioparty.pl
+#EXTINF:-1 tvg-id="Poland_32" tvg-name="Radioparty.pl" tvg-logo="http://radioparty.pl/favicon.ico" group-title="Poland",Radioparty.pl
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://s7.radioparty.pl:8000/
+
+#EXTINF:-1 tvg-id="Poland_33" tvg-name="Minimal Mix Radio" tvg-logo="" group-title="Poland",Minimal Mix Radio
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://minimalmix.com/minimalmixradio.m3u
 
 #EXTINF:-1 tvg-id="Poland_34" tvg-name="Radio Krakow" tvg-logo="" group-title="Poland",Radio Krakow
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -3417,10 +3421,6 @@ http://radiorecord.hostingradio.ru/naft96.aacp
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://rusradio.hostingradio.ru/rusradio128.mp3
 
-#EXTINF:-1 tvg-id="The Russian Federation_45" tvg-name="Радио \"Маяк\"" tvg-logo="" group-title="The Russian Federation",Радио \"Маяк\"
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://icecast-vgtrk.cdnvideo.ru/mayakfm
-
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="The United Arab Emirates",The United Arab Emirates
 #EXTGRP:The United Arab Emirates
 
@@ -3555,13 +3555,13 @@ http://stream.techno.fm/radio.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://media-ice.musicradio.com/LBCLondonMP3Low
 
-#EXTINF:-1 tvg-id="The United Kingdom Of Great Britain And Northern Ireland_24" tvg-name="Different Drumz DnB Radio" tvg-logo="http://www.differentdrumz.co.uk/wp-content/uploads/fbrfg/apple-touch-icon-114x114.png" group-title="The United Kingdom Of Great Britain And Northern Ireland",Different Drumz DnB Radio
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://andromeda.shoutca.st:8031/
-
-#EXTINF:-1 tvg-id="The United Kingdom Of Great Britain And Northern Ireland_25" tvg-name="Radio X" tvg-logo="http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png" group-title="The United Kingdom Of Great Britain And Northern Ireland",Radio X
+#EXTINF:-1 tvg-id="The United Kingdom Of Great Britain And Northern Ireland_24" tvg-name="Radio X" tvg-logo="http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png" group-title="The United Kingdom Of Great Britain And Northern Ireland",Radio X
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://media-the.musicradio.com/RadioXUK
+
+#EXTINF:-1 tvg-id="The United Kingdom Of Great Britain And Northern Ireland_25" tvg-name="Different Drumz DnB Radio" tvg-logo="http://www.differentdrumz.co.uk/wp-content/uploads/fbrfg/apple-touch-icon-114x114.png" group-title="The United Kingdom Of Great Britain And Northern Ireland",Different Drumz DnB Radio
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://andromeda.shoutca.st:8031/
 
 #EXTINF:-1 tvg-id="The United Kingdom Of Great Britain And Northern Ireland_26" tvg-name="LOVE.radio Only Love Songs 70s80s90s" tvg-logo="" group-title="The United Kingdom Of Great Britain And Northern Ireland",LOVE.radio Only Love Songs 70s80s90s
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
