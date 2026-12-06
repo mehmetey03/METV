@@ -1130,13 +1130,13 @@ https://icecast.skyrock.net/s/klassiks_aac_64k?tvr_name=radiofr&tvr_section1=64a
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://213.251.190.165/pulstranceHD.mp3
 
-#EXTINF:-1 tvg-id="France_45" tvg-name="Jazzradio.fr Jazz & Classique" tvg-logo="" group-title="France",Jazzradio.fr Jazz & Classique
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://jazz-wr17.ice.infomaniak.ch/jazz-wr17-128.mp3
-
-#EXTINF:-1 tvg-id="France_46" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" group-title="France",RTL
+#EXTINF:-1 tvg-id="France_45" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" group-title="France",RTL
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
+
+#EXTINF:-1 tvg-id="France_46" tvg-name="Jazzradio.fr Jazz & Classique" tvg-logo="" group-title="France",Jazzradio.fr Jazz & Classique
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://jazz-wr17.ice.infomaniak.ch/jazz-wr17-128.mp3
 
 #EXTINF:-1 tvg-id="France_47" tvg-name="FIP autour de l’électro" tvg-logo="http://www.fipradio.fr/dist/favicons/logo-120.png" group-title="France",FIP autour de l’électro
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1476,13 +1476,13 @@ https://ffn-stream19.radiohost.de/radiobollerwagen_mp3-192?ref=radioplayer&liste
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://stream.technolovers.fm/electro-house?ref=radiobrowser
 
-#EXTINF:-1 tvg-id="Germany_79" tvg-name="bigFM Deutsch Rap" tvg-logo="http://cdn.bigfm.de/sites/all/themes/bigfm/favicon.ico" group-title="Germany",bigFM Deutsch Rap
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://streams.bigfm.de/bigfm-deutschrap-128-aac
-
-#EXTINF:-1 tvg-id="Germany_80" tvg-name="Absolut Relax" tvg-logo="https://cms.antenne-deutschland.de/api/media/file/relax-1.png?v=1769085004853" group-title="Germany",Absolut Relax
+#EXTINF:-1 tvg-id="Germany_79" tvg-name="Absolut Relax" tvg-logo="https://cms.antenne-deutschland.de/api/media/file/relax-1.png?v=1769085004853" group-title="Germany",Absolut Relax
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://absolut-relax.live-sm.absolutradio.de/absolut-relax/stream/aacp?maxvbr=3
+
+#EXTINF:-1 tvg-id="Germany_80" tvg-name="bigFM Deutsch Rap" tvg-logo="http://cdn.bigfm.de/sites/all/themes/bigfm/favicon.ico" group-title="Germany",bigFM Deutsch Rap
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://streams.bigfm.de/bigfm-deutschrap-128-aac
 
 #EXTINF:-1 tvg-id="Germany_81" tvg-name="80s80s Depeche Mode" tvg-logo="" group-title="Germany",80s80s Depeche Mode
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1923,13 +1923,13 @@ http://stream.radiojar.com/pyea7q9h5ehvv.m3u
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://stream.zeno.fm/v5kxmagseg0uv
 
-#EXTINF:-1 tvg-id="Islamic Republic Of Iran_13" tvg-name="Radio Mojahed - رادیو مجاهد" tvg-logo="https://assets.mojahedin.org/assets/images/fav.png" group-title="Islamic Republic Of Iran",Radio Mojahed - رادیو مجاهد
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://s2.radio.co/s830691c74/listen
-
-#EXTINF:-1 tvg-id="Islamic Republic Of Iran_14" tvg-name="Radio Simorgh" tvg-logo="" group-title="Islamic Republic Of Iran",Radio Simorgh
+#EXTINF:-1 tvg-id="Islamic Republic Of Iran_13" tvg-name="Radio Simorgh" tvg-logo="" group-title="Islamic Republic Of Iran",Radio Simorgh
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://stream.zeno.fm/jl8n7thgcdftv
+
+#EXTINF:-1 tvg-id="Islamic Republic Of Iran_14" tvg-name="Radio Mojahed - رادیو مجاهد" tvg-logo="https://assets.mojahedin.org/assets/images/fav.png" group-title="Islamic Republic Of Iran",Radio Mojahed - رادیو مجاهد
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://s2.radio.co/s830691c74/listen
 
 #EXTINF:-1 tvg-id="Islamic Republic Of Iran_15" tvg-name="امبدد" tvg-logo="" group-title="Islamic Republic Of Iran",امبدد
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -3281,13 +3281,13 @@ http://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://rock.volna.top/RusRock
 
-#EXTINF:-1 tvg-id="The Russian Federation_10" tvg-name="Nashe Radio" tvg-logo="https://www.nashe.ru/favicons/apple-touch-icon.png" group-title="The Russian Federation",Nashe Radio
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://nashe1.hostingradio.ru/nashe-128.mp3
-
-#EXTINF:-1 tvg-id="The Russian Federation_11" tvg-name="Anon.FM" tvg-logo="https://icecast.anon.fm/favicon.png" group-title="The Russian Federation",Anon.FM
+#EXTINF:-1 tvg-id="The Russian Federation_10" tvg-name="Anon.FM" tvg-logo="https://icecast.anon.fm/favicon.png" group-title="The Russian Federation",Anon.FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://icecast.anon.fm/radio
+
+#EXTINF:-1 tvg-id="The Russian Federation_11" tvg-name="Nashe Radio" tvg-logo="https://www.nashe.ru/favicons/apple-touch-icon.png" group-title="The Russian Federation",Nashe Radio
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://nashe1.hostingradio.ru/nashe-128.mp3
 
 #EXTINF:-1 tvg-id="The Russian Federation_12" tvg-name="Радио Маяк (Radio Mayak)" tvg-logo="" group-title="The Russian Federation",Радио Маяк (Radio Mayak)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
