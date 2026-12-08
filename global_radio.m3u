@@ -1058,13 +1058,13 @@ http://kissfm.ice.infomaniak.ch/kissfm-128.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://broadcast.infomaniak.ch/beurfm-high.mp3
 
-#EXTINF:-1 tvg-id="France_27" tvg-name="FIP Reggae" tvg-logo="https://www.fip.fr/dist/favicons/logo-120.png" group-title="France",FIP Reggae
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://icecast.radiofrance.fr/fipreggae-hifi.aac
-
-#EXTINF:-1 tvg-id="France_28" tvg-name="france info (lofi)" tvg-logo="https://www.francetvinfo.fr/skin/dist/mobile/img/pwa/launcher-76x76-832d6cb324.png" group-title="France",france info (lofi)
+#EXTINF:-1 tvg-id="France_27" tvg-name="france info (lofi)" tvg-logo="https://www.francetvinfo.fr/skin/dist/mobile/img/pwa/launcher-76x76-832d6cb324.png" group-title="France",france info (lofi)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://direct.franceinfo.fr/live/franceinfo-lofi.mp3
+
+#EXTINF:-1 tvg-id="France_28" tvg-name="FIP Reggae" tvg-logo="https://www.fip.fr/dist/favicons/logo-120.png" group-title="France",FIP Reggae
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://icecast.radiofrance.fr/fipreggae-hifi.aac
 
 #EXTINF:-1 tvg-id="France_29" tvg-name="Europe 2" tvg-logo="https://www.europe2.fr/wp-content/themes/melty/europeradio/assets/images/favicons/favicon128.png" group-title="France",Europe 2
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1122,13 +1122,13 @@ http://stream.chantefrance.com/cf-60
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://www.radioking.com/play/alternative-radio-1
 
-#EXTINF:-1 tvg-id="France_43" tvg-name="Skyrock Klassics" tvg-logo="https://skyrock.fm/favicon.ico" group-title="France",Skyrock Klassics
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://icecast.skyrock.net/s/klassiks_aac_64k?tvr_name=radiofr&tvr_section1=64aac
-
-#EXTINF:-1 tvg-id="France_44" tvg-name="PulsRadio Trance" tvg-logo="https://www.pulsradio.com/apple-icon-120x120.png" group-title="France",PulsRadio Trance
+#EXTINF:-1 tvg-id="France_43" tvg-name="PulsRadio Trance" tvg-logo="https://www.pulsradio.com/apple-icon-120x120.png" group-title="France",PulsRadio Trance
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://213.251.190.165/pulstranceHD.mp3
+
+#EXTINF:-1 tvg-id="France_44" tvg-name="Skyrock Klassics" tvg-logo="https://skyrock.fm/favicon.ico" group-title="France",Skyrock Klassics
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://icecast.skyrock.net/s/klassiks_aac_64k?tvr_name=radiofr&tvr_section1=64aac
 
 #EXTINF:-1 tvg-id="France_45" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" group-title="France",RTL
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1300,13 +1300,13 @@ http://streams.radiobob.de/bob-metal/mp3-192/streams.radiobob.de/
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.sunshine-live.de/lounge/mp3-192/stream.sunshine-live.de/
 
-#EXTINF:-1 tvg-id="Germany_35" tvg-name="Technolovers DEEP HOUSE" tvg-logo="" group-title="Germany",Technolovers DEEP HOUSE
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://stream.technolovers.fm/deep-house?ref=radiobrowser
-
-#EXTINF:-1 tvg-id="Germany_36" tvg-name="Bayern 3" tvg-logo="https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512" group-title="Germany",Bayern 3
+#EXTINF:-1 tvg-id="Germany_35" tvg-name="Bayern 3" tvg-logo="https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512" group-title="Germany",Bayern 3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://dispatcher.rndfnk.com/br/br3/live/mp3/mid
+
+#EXTINF:-1 tvg-id="Germany_36" tvg-name="Technolovers DEEP HOUSE" tvg-logo="" group-title="Germany",Technolovers DEEP HOUSE
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://stream.technolovers.fm/deep-house?ref=radiobrowser
 
 #EXTINF:-1 tvg-id="Germany_37" tvg-name="- 0 N - Indie on Radio" tvg-logo="https://www.0nradio.com/logos/0n-indie_600x600.jpg" group-title="Germany",- 0 N - Indie on Radio
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1412,13 +1412,13 @@ http://wdr-wdr3-live.icecast.wdr.de/wdr/wdr3/live/mp3/128/stream.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://live.streams.klassikradio.de/klassikradio-deutschland/stream/mp3
 
-#EXTINF:-1 tvg-id="Germany_63" tvg-name="- 0 N - 2000s on Radio" tvg-logo="https://www.0nradio.com/logos/0n-2000s_600x600.jpg" group-title="Germany",- 0 N - 2000s on Radio
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://0n-2000s.radionetz.de/0n-2000s.mp3
-
-#EXTINF:-1 tvg-id="Germany_64" tvg-name="Deutschlandfunk Kultur | DLF | MP3 128k" tvg-logo="https://www.deutschlandfunkkultur.de/static/img/deutschlandfunk_kultur/icons/apple-touch-icon-128x128.png" group-title="Germany",Deutschlandfunk Kultur | DLF | MP3 128k
+#EXTINF:-1 tvg-id="Germany_63" tvg-name="Deutschlandfunk Kultur | DLF | MP3 128k" tvg-logo="https://www.deutschlandfunkkultur.de/static/img/deutschlandfunk_kultur/icons/apple-touch-icon-128x128.png" group-title="Germany",Deutschlandfunk Kultur | DLF | MP3 128k
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3?aggregator=web
+
+#EXTINF:-1 tvg-id="Germany_64" tvg-name="- 0 N - 2000s on Radio" tvg-logo="https://www.0nradio.com/logos/0n-2000s_600x600.jpg" group-title="Germany",- 0 N - 2000s on Radio
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://0n-2000s.radionetz.de/0n-2000s.mp3
 
 #EXTINF:-1 tvg-id="Germany_65" tvg-name="Sunshine Live - Festival" tvg-logo="" group-title="Germany",Sunshine Live - Festival
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1464,13 +1464,13 @@ http://www.rockantenne.de/webradio/channels/soft-rock.m3u
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://wdr-wdr2-rheinruhr.icecast.wdr.de/wdr/wdr2/rheinruhr/mp3/128/stream.mp3
 
-#EXTINF:-1 tvg-id="Germany_76" tvg-name="80s80s Funk & Soul" tvg-logo="" group-title="Germany",80s80s Funk & Soul
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://streams.80s80s.de/soul/mp3-192/streams.80s80s.de/
-
-#EXTINF:-1 tvg-id="Germany_77" tvg-name="Radio Bollerwagen" tvg-logo="https://www.radio.de/images/broadcasts/80/eb/100349/3/c300.png" group-title="Germany",Radio Bollerwagen
+#EXTINF:-1 tvg-id="Germany_76" tvg-name="Radio Bollerwagen" tvg-logo="https://www.radio.de/images/broadcasts/80/eb/100349/3/c300.png" group-title="Germany",Radio Bollerwagen
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://ffn-stream19.radiohost.de/radiobollerwagen_mp3-192?ref=radioplayer&listenerid=31363233323633323031-323030333a64653a343731363a3730313a623731343a346664383a313761363a39386165-3537373636-4d6f7a696c6c612f352e3020285831313b205562
+
+#EXTINF:-1 tvg-id="Germany_77" tvg-name="80s80s Funk & Soul" tvg-logo="" group-title="Germany",80s80s Funk & Soul
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://streams.80s80s.de/soul/mp3-192/streams.80s80s.de/
 
 #EXTINF:-1 tvg-id="Germany_78" tvg-name="Technolovers ELECTRO HOUSE" tvg-logo="https://i.ibb.co/B4R6kNj/Electrohouse-tl.jpg" group-title="Germany",Technolovers ELECTRO HOUSE
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
