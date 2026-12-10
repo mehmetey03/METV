@@ -1296,13 +1296,13 @@ http://stream02.iloveradio.de/iloveradio13.mp3?hadpreroll
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://streams.radiobob.de/bob-metal/mp3-192/streams.radiobob.de/
 
-#EXTINF:-1 tvg-id="Germany_34" tvg-name="Sunshine Live - Lounge" tvg-logo="" group-title="Germany",Sunshine Live - Lounge
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://stream.sunshine-live.de/lounge/mp3-192/stream.sunshine-live.de/
-
-#EXTINF:-1 tvg-id="Germany_35" tvg-name="Bayern 3" tvg-logo="https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512" group-title="Germany",Bayern 3
+#EXTINF:-1 tvg-id="Germany_34" tvg-name="Bayern 3" tvg-logo="https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512" group-title="Germany",Bayern 3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://dispatcher.rndfnk.com/br/br3/live/mp3/mid
+
+#EXTINF:-1 tvg-id="Germany_35" tvg-name="Sunshine Live - Lounge" tvg-logo="" group-title="Germany",Sunshine Live - Lounge
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://stream.sunshine-live.de/lounge/mp3-192/stream.sunshine-live.de/
 
 #EXTINF:-1 tvg-id="Germany_36" tvg-name="Technolovers DEEP HOUSE" tvg-logo="" group-title="Germany",Technolovers DEEP HOUSE
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1344,13 +1344,13 @@ http://mp3channels.webradio.antenne.de/top-40
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://www.ndr.de/resources/metadaten/audio_ssl/m3u/ndr2.m3u
 
-#EXTINF:-1 tvg-id="Germany_46" tvg-name="NDR Info (Schleswig-Holstein)" tvg-logo="http://www.ndr.de/favicon.ico" group-title="Germany",NDR Info (Schleswig-Holstein)
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://www.ndr.de/resources/metadaten/audio/m3u/ndrinfo_sh.m3u
-
-#EXTINF:-1 tvg-id="Germany_47" tvg-name="Radio Paloma" tvg-logo="https://schlager.radio/wp-content/uploads/2020/11/cropped-radio-paloma-fav-180x180.png" group-title="Germany",Radio Paloma
+#EXTINF:-1 tvg-id="Germany_46" tvg-name="Radio Paloma" tvg-logo="https://schlager.radio/wp-content/uploads/2020/11/cropped-radio-paloma-fav-180x180.png" group-title="Germany",Radio Paloma
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icepool.silvacast.com/RADIOPALOMA.mp3
+
+#EXTINF:-1 tvg-id="Germany_47" tvg-name="NDR Info (Schleswig-Holstein)" tvg-logo="http://www.ndr.de/favicon.ico" group-title="Germany",NDR Info (Schleswig-Holstein)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://www.ndr.de/resources/metadaten/audio/m3u/ndrinfo_sh.m3u
 
 #EXTINF:-1 tvg-id="Germany_48" tvg-name="TechnoBase.FM" tvg-logo="https://cdn.onlineradiobox.com/img/l/0/32040.v12.png" group-title="Germany",TechnoBase.FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1420,13 +1420,13 @@ https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3?aggregator=web
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://0n-2000s.radionetz.de/0n-2000s.mp3
 
-#EXTINF:-1 tvg-id="Germany_65" tvg-name="Sunshine Live - Festival" tvg-logo="" group-title="Germany",Sunshine Live - Festival
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://stream.sunshine-live.de/festival/mp3-192/stream.sunshine-live.de/
-
-#EXTINF:-1 tvg-id="Germany_66" tvg-name="WDR 1Live Diggi" tvg-logo="https://www1.wdr.de/radio/1live-diggi/resources-v5.122.3/img/favicon/apple-touch-icon.png" group-title="Germany",WDR 1Live Diggi
+#EXTINF:-1 tvg-id="Germany_65" tvg-name="WDR 1Live Diggi" tvg-logo="https://www1.wdr.de/radio/1live-diggi/resources-v5.122.3/img/favicon/apple-touch-icon.png" group-title="Germany",WDR 1Live Diggi
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://wdr-1live-diggi.icecast.wdr.de/wdr/1live/diggi/mp3/128/stream.mp3
+
+#EXTINF:-1 tvg-id="Germany_66" tvg-name="Sunshine Live - Festival" tvg-logo="" group-title="Germany",Sunshine Live - Festival
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://stream.sunshine-live.de/festival/mp3-192/stream.sunshine-live.de/
 
 #EXTINF:-1 tvg-id="Germany_67" tvg-name="1000 Goldschlager" tvg-logo="https://1000goldschlager.de/apple-icon-120x120.png" group-title="Germany",1000 Goldschlager
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1472,25 +1472,29 @@ https://ffn-stream19.radiohost.de/radiobollerwagen_mp3-192?ref=radioplayer&liste
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://streams.80s80s.de/soul/mp3-192/streams.80s80s.de/
 
-#EXTINF:-1 tvg-id="Germany_78" tvg-name="Technolovers ELECTRO HOUSE" tvg-logo="https://i.ibb.co/B4R6kNj/Electrohouse-tl.jpg" group-title="Germany",Technolovers ELECTRO HOUSE
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://stream.technolovers.fm/electro-house?ref=radiobrowser
-
-#EXTINF:-1 tvg-id="Germany_79" tvg-name="Absolut Relax" tvg-logo="https://cms.antenne-deutschland.de/api/media/file/relax-1.png?v=1769085004853" group-title="Germany",Absolut Relax
+#EXTINF:-1 tvg-id="Germany_78" tvg-name="Absolut Relax" tvg-logo="https://cms.antenne-deutschland.de/api/media/file/relax-1.png?v=1769085004853" group-title="Germany",Absolut Relax
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://absolut-relax.live-sm.absolutradio.de/absolut-relax/stream/aacp?maxvbr=3
+
+#EXTINF:-1 tvg-id="Germany_79" tvg-name="Technolovers ELECTRO HOUSE" tvg-logo="https://i.ibb.co/B4R6kNj/Electrohouse-tl.jpg" group-title="Germany",Technolovers ELECTRO HOUSE
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://stream.technolovers.fm/electro-house?ref=radiobrowser
 
 #EXTINF:-1 tvg-id="Germany_80" tvg-name="bigFM Deutsch Rap" tvg-logo="http://cdn.bigfm.de/sites/all/themes/bigfm/favicon.ico" group-title="Germany",bigFM Deutsch Rap
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://streams.bigfm.de/bigfm-deutschrap-128-aac
 
-#EXTINF:-1 tvg-id="Germany_81" tvg-name="80s80s Depeche Mode" tvg-logo="" group-title="Germany",80s80s Depeche Mode
+#EXTINF:-1 tvg-id="Germany_81" tvg-name="WDR4" tvg-logo="https://www1.wdr.de/radio/wdr4/wdrvier_logo104~_v-ARDAustauschformat.jpg" group-title="Germany",WDR4
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3
+
+#EXTINF:-1 tvg-id="Germany_82" tvg-name="80s80s Depeche Mode" tvg-logo="" group-title="Germany",80s80s Depeche Mode
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://streams.80s80s.de/dm/mp3-192/streams.80s80s.de/
 
-#EXTINF:-1 tvg-id="Germany_82" tvg-name="WDR4" tvg-logo="https://www1.wdr.de/radio/wdr4/wdrvier_logo104~_v-ARDAustauschformat.jpg" group-title="Germany",WDR4
+#EXTINF:-1 tvg-id="Germany_83" tvg-name="OLDIE ANTENNE" tvg-logo="https://www.oldie-antenne.de/logos/oldie-antenne/apple-touch-icon.png" group-title="Germany",OLDIE ANTENNE
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3
+https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Greece",Greece
 #EXTGRP:Greece
@@ -1647,13 +1651,13 @@ http://188.165.11.30:4420/live.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://oxygenmusic.hu:8443/oxygenclassicrock
 
-#EXTINF:-1 tvg-id="Hungary_17" tvg-name="Danubius Rádió" tvg-logo="https://www.danubiusradio.hu/logo192.png" group-title="Hungary",Danubius Rádió
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://stream.danubiusradio.hu/danubius_128k
-
-#EXTINF:-1 tvg-id="Hungary_18" tvg-name="Mercy Rádió - Mulatós" tvg-logo="http://mercyradio.eu/wp-content/uploads/2014/02/fredy-mediapartner.png" group-title="Hungary",Mercy Rádió - Mulatós
+#EXTINF:-1 tvg-id="Hungary_17" tvg-name="Mercy Rádió - Mulatós" tvg-logo="http://mercyradio.eu/wp-content/uploads/2014/02/fredy-mediapartner.png" group-title="Hungary",Mercy Rádió - Mulatós
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.mercyradio.eu/mulatos.mp3
+
+#EXTINF:-1 tvg-id="Hungary_18" tvg-name="Danubius Rádió" tvg-logo="https://www.danubiusradio.hu/logo192.png" group-title="Hungary",Danubius Rádió
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://stream.danubiusradio.hu/danubius_128k
 
 #EXTINF:-1 tvg-id="Hungary_19" tvg-name="Klubrádió - Zebrádió" tvg-logo="https://zebradio.klubradio.hu/static/frontend/icon/logo.png" group-title="Hungary",Klubrádió - Zebrádió
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -2129,10 +2133,6 @@ http://edge.radiomontecarlo.net/rmcweb020
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://ice10.fluidstream.net/anni60tn.aac
 
-#EXTINF:-1 tvg-id="Italy_41" tvg-name="RAI 2" tvg-logo="" group-title="Italy",RAI 2
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://icestreaming.rai.it/2.mp3
-
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Jamaica",Jamaica
 #EXTGRP:Jamaica
 
@@ -2558,13 +2558,13 @@ https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream3.polskieradio.pl:8956/;
 
-#EXTINF:-1 tvg-id="Poland_10" tvg-name="RMF 80s Disco" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" group-title="Poland",RMF 80s Disco
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://195.150.20.9/80SDISCO
-
-#EXTINF:-1 tvg-id="Poland_11" tvg-name="VOX FM" tvg-logo="https://www.voxfm.pl/apple-touch-icon.png" group-title="Poland",VOX FM
+#EXTINF:-1 tvg-id="Poland_10" tvg-name="VOX FM" tvg-logo="https://www.voxfm.pl/apple-touch-icon.png" group-title="Poland",VOX FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://www.emsoft.ct8.pl/inne/time.m3u?id=3990
+
+#EXTINF:-1 tvg-id="Poland_11" tvg-name="RMF 80s Disco" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" group-title="Poland",RMF 80s Disco
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://195.150.20.9/80SDISCO
 
 #EXTINF:-1 tvg-id="Poland_12" tvg-name="Radio Wnet" tvg-logo="https://wnet.fm/wp-content/uploads/2019/03/cropped-favikon-145x145.png" group-title="Poland",Radio Wnet
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
