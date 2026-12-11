@@ -1492,10 +1492,6 @@ https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://streams.80s80s.de/dm/mp3-192/streams.80s80s.de/
 
-#EXTINF:-1 tvg-id="Germany_83" tvg-name="OLDIE ANTENNE" tvg-logo="https://www.oldie-antenne.de/logos/oldie-antenne/apple-touch-icon.png" group-title="Germany",OLDIE ANTENNE
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer
-
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Greece",Greece
 #EXTGRP:Greece
 
@@ -1651,13 +1647,13 @@ http://188.165.11.30:4420/live.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://oxygenmusic.hu:8443/oxygenclassicrock
 
-#EXTINF:-1 tvg-id="Hungary_17" tvg-name="Mercy Rádió - Mulatós" tvg-logo="http://mercyradio.eu/wp-content/uploads/2014/02/fredy-mediapartner.png" group-title="Hungary",Mercy Rádió - Mulatós
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://stream.mercyradio.eu/mulatos.mp3
-
-#EXTINF:-1 tvg-id="Hungary_18" tvg-name="Danubius Rádió" tvg-logo="https://www.danubiusradio.hu/logo192.png" group-title="Hungary",Danubius Rádió
+#EXTINF:-1 tvg-id="Hungary_17" tvg-name="Danubius Rádió" tvg-logo="https://www.danubiusradio.hu/logo192.png" group-title="Hungary",Danubius Rádió
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.danubiusradio.hu/danubius_128k
+
+#EXTINF:-1 tvg-id="Hungary_18" tvg-name="Mercy Rádió - Mulatós" tvg-logo="http://mercyradio.eu/wp-content/uploads/2014/02/fredy-mediapartner.png" group-title="Hungary",Mercy Rádió - Mulatós
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://stream.mercyradio.eu/mulatos.mp3
 
 #EXTINF:-1 tvg-id="Hungary_19" tvg-name="Klubrádió - Zebrádió" tvg-logo="https://zebradio.klubradio.hu/static/frontend/icon/logo.png" group-title="Hungary",Klubrádió - Zebrádió
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -3164,6 +3160,10 @@ http://strm112.1.fm/ambientpsy_mobile_mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://strm112.1.fm/dance_mobile_mp3
 
+#EXTINF:-1 tvg-id="Switzerland_19" tvg-name="1.FM - Ibiza Chill Tropical" tvg-logo="" group-title="Switzerland",1.FM - Ibiza Chill Tropical
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://strm112.1.fm/ibizachill_mobile_mp3?aw_0_req.gdpr=true
+
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Syrian Arab Republic",Syrian Arab Republic
 #EXTGRP:Syrian Arab Republic
 
@@ -3649,13 +3649,13 @@ https://playerservices.streamtheworld.com/pls/977_80.m3u
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://playerservices.streamtheworld.com/pls/977_HITS.m3u
 
-#EXTINF:-1 tvg-id="The United States Of America_8" tvg-name="Ambient Sleeping Pill" tvg-logo="" group-title="The United States Of America",Ambient Sleeping Pill
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://radio.stereoscenic.com/asp-h
-
-#EXTINF:-1 tvg-id="The United States Of America_9" tvg-name="Frisky" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="The United States Of America",Frisky
+#EXTINF:-1 tvg-id="The United States Of America_8" tvg-name="Frisky" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="The United States Of America",Frisky
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream2.friskyradio.com/frisky_mp3_hi
+
+#EXTINF:-1 tvg-id="The United States Of America_9" tvg-name="Ambient Sleeping Pill" tvg-logo="" group-title="The United States Of America",Ambient Sleeping Pill
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://radio.stereoscenic.com/asp-h
 
 #EXTINF:-1 tvg-id="The United States Of America_10" tvg-name="Classic Vinyl HD Opus" tvg-logo="https://icecast.walmradio.com:8443/classic.jpg" group-title="The United States Of America",Classic Vinyl HD Opus
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -3957,13 +3957,13 @@ https://classicrock109.com/tunein/cr109hi.m3u
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://peacefulpiano.stream.publicradio.org/peacefulpiano.mp3
 
-#EXTINF:-1 tvg-id="The United States Of America_85" tvg-name="Indie X FM" tvg-logo="" group-title="The United States Of America",Indie X FM
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://kathy.torontocast.com:2690/stream
-
-#EXTINF:-1 tvg-id="The United States Of America_86" tvg-name="Radio Paradise Rock Mix FLAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="The United States Of America",Radio Paradise Rock Mix FLAC
+#EXTINF:-1 tvg-id="The United States Of America_85" tvg-name="Radio Paradise Rock Mix FLAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="The United States Of America",Radio Paradise Rock Mix FLAC
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://stream.radioparadise.com/rock-flac
+
+#EXTINF:-1 tvg-id="The United States Of America_86" tvg-name="Indie X FM" tvg-logo="" group-title="The United States Of America",Indie X FM
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://kathy.torontocast.com:2690/stream
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Togo",Togo
 #EXTGRP:Togo
