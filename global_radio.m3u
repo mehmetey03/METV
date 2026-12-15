@@ -1114,17 +1114,17 @@ http://stream.chantefrance.com/cf-emotion
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.radiofrance.fr/fiprock-hifi.aac
 
-#EXTINF:-1 tvg-id="France_41" tvg-name="Chante France 60's" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France 60's
+#EXTINF:-1 tvg-id="France_41" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" group-title="France",RTL
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
+
+#EXTINF:-1 tvg-id="France_42" tvg-name="Chante France 60's" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France 60's
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.chantefrance.com/cf-60
 
-#EXTINF:-1 tvg-id="France_42" tvg-name="Alternative Radio" tvg-logo="" group-title="France",Alternative Radio
+#EXTINF:-1 tvg-id="France_43" tvg-name="Alternative Radio" tvg-logo="" group-title="France",Alternative Radio
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://www.radioking.com/play/alternative-radio-1
-
-#EXTINF:-1 tvg-id="France_43" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" group-title="France",RTL
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
 
 #EXTINF:-1 tvg-id="France_44" tvg-name="Skyrock Klassics" tvg-logo="https://skyrock.fm/favicon.ico" group-title="France",Skyrock Klassics
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -2101,13 +2101,13 @@ http://icy.unitedradio.it/105Zoo.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icy.unitedradio.it/VirginRogerWaters.mp3
 
-#EXTINF:-1 tvg-id="Italy_33" tvg-name="R101 Made in Italy" tvg-logo="" group-title="Italy",R101 Made in Italy
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://icy.unitedradio.it/R101MadeInItaly.aac
-
-#EXTINF:-1 tvg-id="Italy_34" tvg-name="RDS relax" tvg-logo="https://rdsrelax.it/images/logo.png" group-title="Italy",RDS relax
+#EXTINF:-1 tvg-id="Italy_33" tvg-name="RDS relax" tvg-logo="https://rdsrelax.it/images/logo.png" group-title="Italy",RDS relax
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icstream.rds.radio/rdsrelax
+
+#EXTINF:-1 tvg-id="Italy_34" tvg-name="R101 Made in Italy" tvg-logo="" group-title="Italy",R101 Made in Italy
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://icy.unitedradio.it/R101MadeInItaly.aac
 
 #EXTINF:-1 tvg-id="Italy_35" tvg-name="Virgin Radio Rock '90" tvg-logo="" group-title="Italy",Virgin Radio Rock '90
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -2626,13 +2626,13 @@ http://195.150.20.7/NOSTALGIA
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://pl02.cdn.eurozet.pl/plu-waw.mp3?redirected=02
 
-#EXTINF:-1 tvg-id="Poland_27" tvg-name="Rock Radio" tvg-logo="" group-title="Poland",Rock Radio
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://radiostream.pl/tuba8-1.mp3?cache=1650763965
-
-#EXTINF:-1 tvg-id="Poland_28" tvg-name="Radioparty.pl Vocal Trance" tvg-logo="https://radioparty.pl/favicon.ico" group-title="Poland",Radioparty.pl Vocal Trance
+#EXTINF:-1 tvg-id="Poland_27" tvg-name="Radioparty.pl Vocal Trance" tvg-logo="https://radioparty.pl/favicon.ico" group-title="Poland",Radioparty.pl Vocal Trance
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://s2.radioparty.pl:8025/vocaltrance
+
+#EXTINF:-1 tvg-id="Poland_28" tvg-name="Rock Radio" tvg-logo="" group-title="Poland",Rock Radio
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://radiostream.pl/tuba8-1.mp3?cache=1650763965
 
 #EXTINF:-1 tvg-id="Poland_29" tvg-name="Radio Italo4you 64kbps" tvg-logo="https://cdn-radiotime-logos.tunein.com/s98663q.png" group-title="Poland",Radio Italo4you 64kbps
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -3829,13 +3829,13 @@ http://nap.casthost.net:8626/stream
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://www.181.fm/stream/pls/181-70s.m3u
 
-#EXTINF:-1 tvg-id="The United States Of America_53" tvg-name="100hitz - Top 40" tvg-logo="https://100hitz.com/favicon.ico" group-title="The United States Of America",100hitz - Top 40
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://pureplay.cdnstream1.com/6025_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NTI4MSwiaXNzIjoidGlzcnYifQ.cUMfsrk262BNjQXnfXkKBefQOqoRn2nweLrx5obNPhM
-
-#EXTINF:-1 tvg-id="The United States Of America_54" tvg-name="MSNBC" tvg-logo="https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/msnbc/all-other-sizes-PNG.ico/favicon-96x96.png" group-title="The United States Of America",MSNBC
+#EXTINF:-1 tvg-id="The United States Of America_53" tvg-name="MSNBC" tvg-logo="https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/msnbc/all-other-sizes-PNG.ico/favicon-96x96.png" group-title="The United States Of America",MSNBC
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://tunein.cdnstream1.com/3511_96.mp3
+
+#EXTINF:-1 tvg-id="The United States Of America_54" tvg-name="100hitz - Top 40" tvg-logo="https://100hitz.com/favicon.ico" group-title="The United States Of America",100hitz - Top 40
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://pureplay.cdnstream1.com/6025_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NTI4MSwiaXNzIjoidGlzcnYifQ.cUMfsrk262BNjQXnfXkKBefQOqoRn2nweLrx5obNPhM
 
 #EXTINF:-1 tvg-id="The United States Of America_55" tvg-name="SomaFM Fluid (128k MP3)" tvg-logo="https://somafm.com/img3/fluid-400.jpg" group-title="The United States Of America",SomaFM Fluid (128k MP3)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
