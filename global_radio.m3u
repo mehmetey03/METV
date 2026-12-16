@@ -1110,13 +1110,13 @@ https://rfienchinois64k.ice.infomaniak.ch/rfienchinois-64.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.chantefrance.com/cf-emotion
 
-#EXTINF:-1 tvg-id="France_40" tvg-name="FIP Rock" tvg-logo="https://cdn.radiofrance.fr/s3/cruiser-production/2019/06/f5b944ca-9a21-4970-8eed-e711dac8ac15/200x200_fip-rock_ok.jpg" group-title="France",FIP Rock
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://icecast.radiofrance.fr/fiprock-hifi.aac
-
-#EXTINF:-1 tvg-id="France_41" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" group-title="France",RTL
+#EXTINF:-1 tvg-id="France_40" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" group-title="France",RTL
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
+
+#EXTINF:-1 tvg-id="France_41" tvg-name="FIP Rock" tvg-logo="https://cdn.radiofrance.fr/s3/cruiser-production/2019/06/f5b944ca-9a21-4970-8eed-e711dac8ac15/200x200_fip-rock_ok.jpg" group-title="France",FIP Rock
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://icecast.radiofrance.fr/fiprock-hifi.aac
 
 #EXTINF:-1 tvg-id="France_42" tvg-name="Chante France 60's" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France 60's
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1448,13 +1448,13 @@ https://0n-60s.radionetz.de/0n-60s.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.sunshine-live.de/house/mp3-192/stream.sunshine-live.de/
 
-#EXTINF:-1 tvg-id="Germany_72" tvg-name="KLASSIK 1" tvg-logo="https://www.klassik1.de/favicon.png" group-title="Germany",KLASSIK 1
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://icepool.silvacast.com/KLASSIK1.mp3
-
-#EXTINF:-1 tvg-id="Germany_73" tvg-name="ROCKANTENNE Heavy Metal (64 kbps AAC)" tvg-logo="https://www.rockantenne.de/logos/station-rock-antenne/apple-touch-icon.png" group-title="Germany",ROCKANTENNE Heavy Metal (64 kbps AAC)
+#EXTINF:-1 tvg-id="Germany_72" tvg-name="ROCKANTENNE Heavy Metal (64 kbps AAC)" tvg-logo="https://www.rockantenne.de/logos/station-rock-antenne/apple-touch-icon.png" group-title="Germany",ROCKANTENNE Heavy Metal (64 kbps AAC)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://mp3channels.webradio.rockantenne.de/heavy-metal.aac
+
+#EXTINF:-1 tvg-id="Germany_73" tvg-name="KLASSIK 1" tvg-logo="https://www.klassik1.de/favicon.png" group-title="Germany",KLASSIK 1
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://icepool.silvacast.com/KLASSIK1.mp3
 
 #EXTINF:-1 tvg-id="Germany_74" tvg-name="ROCK ANTENNE Soft Rock" tvg-logo="" group-title="Germany",ROCK ANTENNE Soft Rock
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1468,13 +1468,13 @@ http://wdr-wdr2-rheinruhr.icecast.wdr.de/wdr/wdr2/rheinruhr/mp3/128/stream.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://ffn-stream19.radiohost.de/radiobollerwagen_mp3-192?ref=radioplayer&listenerid=31363233323633323031-323030333a64653a343731363a3730313a623731343a346664383a313761363a39386165-3537373636-4d6f7a696c6c612f352e3020285831313b205562
 
-#EXTINF:-1 tvg-id="Germany_77" tvg-name="80s80s Funk & Soul" tvg-logo="" group-title="Germany",80s80s Funk & Soul
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://streams.80s80s.de/soul/mp3-192/streams.80s80s.de/
-
-#EXTINF:-1 tvg-id="Germany_78" tvg-name="Absolut Relax" tvg-logo="https://cms.antenne-deutschland.de/api/media/file/relax-1.png?v=1769085004853" group-title="Germany",Absolut Relax
+#EXTINF:-1 tvg-id="Germany_77" tvg-name="Absolut Relax" tvg-logo="https://cms.antenne-deutschland.de/api/media/file/relax-1.png?v=1769085004853" group-title="Germany",Absolut Relax
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://absolut-relax.live-sm.absolutradio.de/absolut-relax/stream/aacp?maxvbr=3
+
+#EXTINF:-1 tvg-id="Germany_78" tvg-name="80s80s Funk & Soul" tvg-logo="" group-title="Germany",80s80s Funk & Soul
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://streams.80s80s.de/soul/mp3-192/streams.80s80s.de/
 
 #EXTINF:-1 tvg-id="Germany_79" tvg-name="Technolovers ELECTRO HOUSE" tvg-logo="https://i.ibb.co/B4R6kNj/Electrohouse-tl.jpg" group-title="Germany",Technolovers ELECTRO HOUSE
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1864,11 +1864,7 @@ https://l3.itworkscdn.net/itwaudio/9012/stream
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://192.99.170.8:5550/stream
 
-#EXTINF:-1 tvg-id="Iraq_2" tvg-name=". القارئ محمد أيوب" tvg-logo="https://mp3quran.net/img/logo2.png" group-title="Iraq",. القارئ محمد أيوب
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://qurango.net/radio/mohammed_ayyub
-
-#EXTINF:-1 tvg-id="Iraq_3" tvg-name="Al-bilad Radio/Yaqoubi" tvg-logo="https://images.radio.co/station_logos/sb38bf6e66.20180614123831.jpg" group-title="Iraq",Al-bilad Radio/Yaqoubi
+#EXTINF:-1 tvg-id="Iraq_2" tvg-name="Al-bilad Radio/Yaqoubi" tvg-logo="https://images.radio.co/station_logos/sb38bf6e66.20180614123831.jpg" group-title="Iraq",Al-bilad Radio/Yaqoubi
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://streamer.radio.co/sb38bf6e66/listen
 
@@ -2101,13 +2097,13 @@ http://icy.unitedradio.it/105Zoo.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icy.unitedradio.it/VirginRogerWaters.mp3
 
-#EXTINF:-1 tvg-id="Italy_33" tvg-name="RDS relax" tvg-logo="https://rdsrelax.it/images/logo.png" group-title="Italy",RDS relax
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://icstream.rds.radio/rdsrelax
-
-#EXTINF:-1 tvg-id="Italy_34" tvg-name="R101 Made in Italy" tvg-logo="" group-title="Italy",R101 Made in Italy
+#EXTINF:-1 tvg-id="Italy_33" tvg-name="R101 Made in Italy" tvg-logo="" group-title="Italy",R101 Made in Italy
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icy.unitedradio.it/R101MadeInItaly.aac
+
+#EXTINF:-1 tvg-id="Italy_34" tvg-name="RDS relax" tvg-logo="https://rdsrelax.it/images/logo.png" group-title="Italy",RDS relax
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://icstream.rds.radio/rdsrelax
 
 #EXTINF:-1 tvg-id="Italy_35" tvg-name="Virgin Radio Rock '90" tvg-logo="" group-title="Italy",Virgin Radio Rock '90
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -2132,6 +2128,10 @@ http://edge.radiomontecarlo.net/rmcweb020
 #EXTINF:-1 tvg-id="Italy_40" tvg-name="Radio Italia Anni 60 - Trentino Alto Adige" tvg-logo="http://www.radioitaliaanni60.it/templates/enar/images/favicon/apple-touch-icon-120x120.png" group-title="Italy",Radio Italia Anni 60 - Trentino Alto Adige
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://ice10.fluidstream.net/anni60tn.aac
+
+#EXTINF:-1 tvg-id="Italy_41" tvg-name="RAI 2" tvg-logo="" group-title="Italy",RAI 2
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://icestreaming.rai.it/2.mp3
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Jamaica",Jamaica
 #EXTGRP:Jamaica
