@@ -254,27 +254,23 @@ http://stream.zeno.fm/spqbxkqxdf9uv
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://listen.radioking.com/radio/1743/stream/125
 
-#EXTINF:-1 tvg-id="Bangladesh_5" tvg-name="বাংলাদেশ বেতার ঢাকা ক" tvg-logo="null" group-title="Bangladesh",বাংলাদেশ বেতার ঢাকা ক
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://as1.digitalsynapsebd.com:8582/;
-
-#EXTINF:-1 tvg-id="Bangladesh_6" tvg-name="Dhaka FM 90.4" tvg-logo="http://www.dhakafm904.com/assets/images/logo.png" group-title="Bangladesh",Dhaka FM 90.4
+#EXTINF:-1 tvg-id="Bangladesh_5" tvg-name="Dhaka FM 90.4" tvg-logo="http://www.dhakafm904.com/assets/images/logo.png" group-title="Bangladesh",Dhaka FM 90.4
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://118.179.219.244:8000/;?n=d70ecddb2aebf420177c
 
-#EXTINF:-1 tvg-id="Bangladesh_7" tvg-name="Peoples Radio 91.6 FM" tvg-logo="" group-title="Bangladesh",Peoples Radio 91.6 FM
+#EXTINF:-1 tvg-id="Bangladesh_6" tvg-name="Peoples Radio 91.6 FM" tvg-logo="" group-title="Bangladesh",Peoples Radio 91.6 FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://s3.myradiostream.com:14498/listen.mp3
 
-#EXTINF:-1 tvg-id="Bangladesh_8" tvg-name="বাংলাদেশ বেতার বানিজ্যিক কার্যক্রম" tvg-logo="null" group-title="Bangladesh",বাংলাদেশ বেতার বানিজ্যিক কার্যক্রম
+#EXTINF:-1 tvg-id="Bangladesh_7" tvg-name="বাংলাদেশ বেতার বানিজ্যিক কার্যক্রম" tvg-logo="null" group-title="Bangladesh",বাংলাদেশ বেতার বানিজ্যিক কার্যক্রম
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://as1.digitalsynapsebd.com:8741/;
 
-#EXTINF:-1 tvg-id="Bangladesh_9" tvg-name="Radio GoonGoon" tvg-logo="" group-title="Bangladesh",Radio GoonGoon
+#EXTINF:-1 tvg-id="Bangladesh_8" tvg-name="Radio GoonGoon" tvg-logo="" group-title="Bangladesh",Radio GoonGoon
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://audio.streamcast.xyz/listen/radiogoongoon/radio.mp3
 
-#EXTINF:-1 tvg-id="Bangladesh_10" tvg-name="Radio Vivid Voice" tvg-logo="" group-title="Bangladesh",Radio Vivid Voice
+#EXTINF:-1 tvg-id="Bangladesh_9" tvg-name="Radio Vivid Voice" tvg-logo="" group-title="Bangladesh",Radio Vivid Voice
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://stream.zeno.fm/xuin6ocdc2juv
 
@@ -311,6 +307,10 @@ http://icecast.vrtcdn.be/radio1-high.mp3
 #EXTINF:-1 tvg-id="Belgium_2" tvg-name="Bel RTL" tvg-logo="https://www.rtl.be/favicon.ico" group-title="Belgium",Bel RTL
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://belrtl.ice.infomaniak.ch/belrtl-mp3-192.mp3
+
+#EXTINF:-1 tvg-id="Belgium_3" tvg-name="Fun Radio" tvg-logo="http://www.funradio.be/wp-content/themes/rise/assets/img/fav/apple-touch-icon.png" group-title="Belgium",Fun Radio
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://statslive.infomaniak.ch/playlist/funradiobe/funradiobe-high.mp3/playlist.m3u
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Bolivarian Republic Of Venezuela",Bolivarian Republic Of Venezuela
 #EXTGRP:Bolivarian Republic Of Venezuela
@@ -424,13 +424,13 @@ http://streaming.livespanel.com:20000/live
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://radio.saopaulo01.com.br:10913/stream
 
-#EXTINF:-1 tvg-id="Brazil_17" tvg-name="Mix Rio 102.1 Rio de Janeiro RJ" tvg-logo="" group-title="Brazil",Mix Rio 102.1 Rio de Janeiro RJ
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://provisioning.streamtheworld.com/pls/MIXRIOAAC.m3u
-
-#EXTINF:-1 tvg-id="Brazil_18" tvg-name="CBN São Paulo" tvg-logo="" group-title="Brazil",CBN São Paulo
+#EXTINF:-1 tvg-id="Brazil_17" tvg-name="CBN São Paulo" tvg-logo="" group-title="Brazil",CBN São Paulo
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
+
+#EXTINF:-1 tvg-id="Brazil_18" tvg-name="Mix Rio 102.1 Rio de Janeiro RJ" tvg-logo="" group-title="Brazil",Mix Rio 102.1 Rio de Janeiro RJ
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://provisioning.streamtheworld.com/pls/MIXRIOAAC.m3u
 
 #EXTINF:-1 tvg-id="Brazil_19" tvg-name="RÁDIO LIGA SAMBA" tvg-logo="https://www.radio-ao-vivo.com/favicon.ico" group-title="Brazil",RÁDIO LIGA SAMBA
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -439,6 +439,10 @@ http://srv1.braudio.com.br:7308/;stream.nsv
 #EXTINF:-1 tvg-id="Brazil_20" tvg-name="Fita Cassete" tvg-logo="https://img.radios.com.br/radio/lg/radio162745_1603505533.jpg" group-title="Brazil",Fita Cassete
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://server01.ouvir.radio.br:8018/stream
+
+#EXTINF:-1 tvg-id="Brazil_21" tvg-name="Radio Pampa FM 975 - Porto Alegre" tvg-logo="" group-title="Brazil",Radio Pampa FM 975 - Porto Alegre
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://cast4.audiostream.com.br:8653/aac
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Bulgaria",Bulgaria
 #EXTGRP:Bulgaria
@@ -486,10 +490,6 @@ http://play.global.audio/energy-90s.ogg
 #EXTINF:-1 tvg-id="Bulgaria_10" tvg-name="Радио Пияника" tvg-logo="https://www.radiopi.top/favicon.ico" group-title="Bulgaria",Радио Пияника
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://mpc1.mediacp.eu:8024/;
-
-#EXTINF:-1 tvg-id="Bulgaria_11" tvg-name="Maya Varna" tvg-logo="http://radiomaia.com/wp-content/themes/radio/images/favicons/apple-touch-icon-120x120.png" group-title="Bulgaria",Maya Varna
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://rnmediagroup.com:10000/;
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Cambodia",Cambodia
 #EXTGRP:Cambodia
@@ -707,6 +707,10 @@ http://live.enterzagreb.hr:8023/
 #EXTINF:-1 tvg-id="Croatia_10" tvg-name="Radio Kaj" tvg-logo="" group-title="Croatia",Radio Kaj
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://s8.iqstreaming.com:2020/stream/radio-kaj2/stream
+
+#EXTINF:-1 tvg-id="Croatia_11" tvg-name="JR Radio" tvg-logo="https://primary.jwwb.nl/public/y/e/b/temp-vkgnexntjcwymrvyserv/touch-icon-iphone-retina.png?bust=1646524843" group-title="Croatia",JR Radio
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://stream.zeno.fm/pdkt234k698uv.mp3
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Cuba",Cuba
 #EXTGRP:Cuba
@@ -950,203 +954,199 @@ https://xmas-node1.zip.wf/live.aac
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="France",France
 #EXTGRP:France
 
-#EXTINF:-1 tvg-id="France_0" tvg-name="RFI Afrique" tvg-logo="http://www.rfi.fr/apple-touch-icon.png" group-title="France",RFI Afrique
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://live02.rfi.fr/rfiafrique-64.mp3
-
-#EXTINF:-1 tvg-id="France_1" tvg-name="France Info" tvg-logo="https://www.francetvinfo.fr/assets/common/images/pwa/ios/120-0cfbd6d4.png" group-title="France",France Info
+#EXTINF:-1 tvg-id="France_0" tvg-name="France Info" tvg-logo="https://www.francetvinfo.fr/assets/common/images/pwa/ios/120-0cfbd6d4.png" group-title="France",France Info
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.radiofrance.fr/franceinfo-hifi.aac
 
-#EXTINF:-1 tvg-id="France_2" tvg-name="France Culture" tvg-logo="https://www.radiofrance.fr/external/favicons/franceculture/favicon.png" group-title="France",France Culture
+#EXTINF:-1 tvg-id="France_1" tvg-name="France Culture" tvg-logo="https://www.radiofrance.fr/external/favicons/franceculture/favicon.png" group-title="France",France Culture
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.radiofrance.fr/franceculture-hifi.aac
 
-#EXTINF:-1 tvg-id="France_3" tvg-name="EuroDance 90 radio" tvg-logo="https://eurodance90.fr/favicon.ico" group-title="France",EuroDance 90 radio
+#EXTINF:-1 tvg-id="France_2" tvg-name="EuroDance 90 radio" tvg-logo="https://eurodance90.fr/favicon.ico" group-title="France",EuroDance 90 radio
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323
 
-#EXTINF:-1 tvg-id="France_4" tvg-name="100% Radio 80" tvg-logo="https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico" group-title="France",100% Radio 80
+#EXTINF:-1 tvg-id="France_3" tvg-name="100% Radio 80" tvg-logo="https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico" group-title="France",100% Radio 80
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://100radio-80.ice.infomaniak.ch/100radio-80-128.mp3
 
-#EXTINF:-1 tvg-id="France_5" tvg-name="La Grosse Radio Reggae" tvg-logo="https://www.lagrosseradio.com/favicon.ico" group-title="France",La Grosse Radio Reggae
+#EXTINF:-1 tvg-id="France_4" tvg-name="La Grosse Radio Reggae" tvg-logo="https://www.lagrosseradio.com/favicon.ico" group-title="France",La Grosse Radio Reggae
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://hd.lagrosseradio.info/lagrosseradio-reggae-192.mp3
 
-#EXTINF:-1 tvg-id="France_6" tvg-name="Radio Meuh" tvg-logo="" group-title="France",Radio Meuh
+#EXTINF:-1 tvg-id="France_5" tvg-name="Radio Meuh" tvg-logo="" group-title="France",Radio Meuh
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3
 
-#EXTINF:-1 tvg-id="France_7" tvg-name="Chante France" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France
+#EXTINF:-1 tvg-id="France_6" tvg-name="Chante France" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.chantefrance.com/Chante_France
 
-#EXTINF:-1 tvg-id="France_8" tvg-name="France Musique" tvg-logo="" group-title="France",France Musique
+#EXTINF:-1 tvg-id="France_7" tvg-name="France Musique" tvg-logo="" group-title="France",France Musique
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://direct.francemusique.fr/live/francemusique-midfi.mp3
 
-#EXTINF:-1 tvg-id="France_9" tvg-name="Latina Salsa" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/latina/images/favicon.ico" group-title="France",Latina Salsa
+#EXTINF:-1 tvg-id="France_8" tvg-name="Latina Salsa" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/latina/images/favicon.ico" group-title="France",Latina Salsa
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://latinasalsa.ice.infomaniak.ch/latinasalsa.mp3
 
-#EXTINF:-1 tvg-id="France_10" tvg-name="100% Radio Hit" tvg-logo="https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico" group-title="France",100% Radio Hit
+#EXTINF:-1 tvg-id="France_9" tvg-name="100% Radio Hit" tvg-logo="https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico" group-title="France",100% Radio Hit
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://100radio-hit.ice.infomaniak.ch/100radio-hit-128.mp3
 
-#EXTINF:-1 tvg-id="France_11" tvg-name="Chante France 80's" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France 80's
+#EXTINF:-1 tvg-id="France_10" tvg-name="Chante France 80's" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France 80's
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream1.chantefrance.com/cf-80
 
-#EXTINF:-1 tvg-id="France_12" tvg-name="Generations R&B" tvg-logo="http://generations.fr/media/radio/thumb/90x90_rnb.png" group-title="France",Generations R&B
+#EXTINF:-1 tvg-id="France_11" tvg-name="Generations R&B" tvg-logo="http://generations.fr/media/radio/thumb/90x90_rnb.png" group-title="France",Generations R&B
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://generationfm-slowjam.ice.infomaniak.ch/generationfm-slowjam-high.mp3
 
-#EXTINF:-1 tvg-id="France_13" tvg-name="La Grosse Radio Métal" tvg-logo="" group-title="France",La Grosse Radio Métal
+#EXTINF:-1 tvg-id="France_12" tvg-name="La Grosse Radio Métal" tvg-logo="" group-title="France",La Grosse Radio Métal
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://hd.lagrosseradio.info/lagrosseradio-metal-192.mp3
 
-#EXTINF:-1 tvg-id="France_14" tvg-name="France Musique" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/France_Musique_logo_2021.svg" group-title="France",France Musique
+#EXTINF:-1 tvg-id="France_13" tvg-name="France Musique" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/France_Musique_logo_2021.svg" group-title="France",France Musique
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.radiofrance.fr/francemusique-hifi.aac
 
-#EXTINF:-1 tvg-id="France_15" tvg-name="Latina Reggaeton" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/latina/images/favicon.ico" group-title="France",Latina Reggaeton
+#EXTINF:-1 tvg-id="France_14" tvg-name="Latina Reggaeton" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/latina/images/favicon.ico" group-title="France",Latina Reggaeton
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://latinareggaeton.ice.infomaniak.ch/latinareggaeton.mp3
 
-#EXTINF:-1 tvg-id="France_16" tvg-name="FIP Jazz" tvg-logo="https://www.fip.fr/dist/favicons/logo-120.png" group-title="France",FIP Jazz
+#EXTINF:-1 tvg-id="France_15" tvg-name="FIP Jazz" tvg-logo="https://www.fip.fr/dist/favicons/logo-120.png" group-title="France",FIP Jazz
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.radiofrance.fr/fipjazz-hifi.aac
 
-#EXTINF:-1 tvg-id="France_17" tvg-name="Jazz Radio Only Women" tvg-logo="https://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="France",Jazz Radio Only Women
+#EXTINF:-1 tvg-id="France_16" tvg-name="Jazz Radio Only Women" tvg-logo="https://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="France",Jazz Radio Only Women
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://jazz-wr16.ice.infomaniak.ch/jazz-wr16-128.mp3
 
-#EXTINF:-1 tvg-id="France_18" tvg-name="Yoga Chill" tvg-logo="https://www.vip-radios.fm/favicon.ico" group-title="France",Yoga Chill
+#EXTINF:-1 tvg-id="France_17" tvg-name="Yoga Chill" tvg-logo="https://www.vip-radios.fm/favicon.ico" group-title="France",Yoga Chill
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://178.32.111.41:8027/stream-128kmp3-YogaChill
 
-#EXTINF:-1 tvg-id="France_19" tvg-name="Generations Rap U.S" tvg-logo="https://generations.fr/apple-touch-icon-120x120.png" group-title="France",Generations Rap U.S
+#EXTINF:-1 tvg-id="France_18" tvg-name="Generations Rap U.S" tvg-logo="https://generations.fr/apple-touch-icon-120x120.png" group-title="France",Generations Rap U.S
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
 
-#EXTINF:-1 tvg-id="France_20" tvg-name="France Musique | Classique Easy" tvg-logo="" group-title="France",France Musique | Classique Easy
+#EXTINF:-1 tvg-id="France_19" tvg-name="France Musique | Classique Easy" tvg-logo="" group-title="France",France Musique | Classique Easy
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://direct.francemusique.fr/live/francemusiqueeasyclassique-hifi.mp3
 
-#EXTINF:-1 tvg-id="France_21" tvg-name="RMC Info Talk Sport" tvg-logo="https://rmc.bfmtv.com/android-icon-192x192.png" group-title="France",RMC Info Talk Sport
+#EXTINF:-1 tvg-id="France_20" tvg-name="RMC Info Talk Sport" tvg-logo="https://rmc.bfmtv.com/android-icon-192x192.png" group-title="France",RMC Info Talk Sport
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web
 
-#EXTINF:-1 tvg-id="France_22" tvg-name="Generations Rap FR Gold" tvg-logo="https://generations.fr/apple-touch-icon-120x120.png" group-title="France",Generations Rap FR Gold
+#EXTINF:-1 tvg-id="France_21" tvg-name="Generations Rap FR Gold" tvg-logo="https://generations.fr/apple-touch-icon-120x120.png" group-title="France",Generations Rap FR Gold
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://gene-wr06.ice.infomaniak.ch/gene-wr06.mp3
 
-#EXTINF:-1 tvg-id="France_23" tvg-name="Jazz Radio Electro Swing" tvg-logo="http://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="France",Jazz Radio Electro Swing
+#EXTINF:-1 tvg-id="France_22" tvg-name="Jazz Radio Electro Swing" tvg-logo="http://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="France",Jazz Radio Electro Swing
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://jazz-wr04.ice.infomaniak.ch/jazz-wr04-128.mp3
 
-#EXTINF:-1 tvg-id="France_24" tvg-name="Jazz Radio Soul" tvg-logo="https://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="France",Jazz Radio Soul
+#EXTINF:-1 tvg-id="France_23" tvg-name="Jazz Radio Soul" tvg-logo="https://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="France",Jazz Radio Soul
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://jazz-wr10.ice.infomaniak.ch/jazz-wr10-128.mp3
 
-#EXTINF:-1 tvg-id="France_25" tvg-name="Kiss FM (de Saint-Tropez à Monaco)" tvg-logo="http://www.kissfm.fr/wp-content/uploads/2023/09/apple-touch-icon.png" group-title="France",Kiss FM (de Saint-Tropez à Monaco)
+#EXTINF:-1 tvg-id="France_24" tvg-name="Kiss FM (de Saint-Tropez à Monaco)" tvg-logo="http://www.kissfm.fr/wp-content/uploads/2023/09/apple-touch-icon.png" group-title="France",Kiss FM (de Saint-Tropez à Monaco)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://kissfm.ice.infomaniak.ch/kissfm-128.mp3
 
-#EXTINF:-1 tvg-id="France_26" tvg-name="Beur FM" tvg-logo="http://www.beurfm.net/favicon.ico" group-title="France",Beur FM
+#EXTINF:-1 tvg-id="France_25" tvg-name="Beur FM" tvg-logo="http://www.beurfm.net/favicon.ico" group-title="France",Beur FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://broadcast.infomaniak.ch/beurfm-high.mp3
 
-#EXTINF:-1 tvg-id="France_27" tvg-name="france info (lofi)" tvg-logo="https://www.francetvinfo.fr/skin/dist/mobile/img/pwa/launcher-76x76-832d6cb324.png" group-title="France",france info (lofi)
+#EXTINF:-1 tvg-id="France_26" tvg-name="france info (lofi)" tvg-logo="https://www.francetvinfo.fr/skin/dist/mobile/img/pwa/launcher-76x76-832d6cb324.png" group-title="France",france info (lofi)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://direct.franceinfo.fr/live/franceinfo-lofi.mp3
 
-#EXTINF:-1 tvg-id="France_28" tvg-name="FIP Reggae" tvg-logo="https://www.fip.fr/dist/favicons/logo-120.png" group-title="France",FIP Reggae
+#EXTINF:-1 tvg-id="France_27" tvg-name="FIP Reggae" tvg-logo="https://www.fip.fr/dist/favicons/logo-120.png" group-title="France",FIP Reggae
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.radiofrance.fr/fipreggae-hifi.aac
 
-#EXTINF:-1 tvg-id="France_29" tvg-name="Europe 2" tvg-logo="https://www.europe2.fr/wp-content/themes/melty/europeradio/assets/images/favicons/favicon128.png" group-title="France",Europe 2
+#EXTINF:-1 tvg-id="France_28" tvg-name="Europe 2" tvg-logo="https://www.europe2.fr/wp-content/themes/melty/europeradio/assets/images/favicons/favicon128.png" group-title="France",Europe 2
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://europe2.lmn.fm/europe2.mp3
 
-#EXTINF:-1 tvg-id="France_30" tvg-name="Latina" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/latina/images/favicon.ico" group-title="France",Latina
+#EXTINF:-1 tvg-id="France_29" tvg-name="Latina" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/latina/images/favicon.ico" group-title="France",Latina
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://start-latina.ice.infomaniak.ch/start-latina-high.mp3
 
-#EXTINF:-1 tvg-id="France_31" tvg-name="Jazz Radio Piano Jazz" tvg-logo="https://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="France",Jazz Radio Piano Jazz
+#EXTINF:-1 tvg-id="France_30" tvg-name="Jazz Radio Piano Jazz" tvg-logo="https://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="France",Jazz Radio Piano Jazz
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://jzr-piano.ice.infomaniak.ch/jzr-piano.mp3
 
-#EXTINF:-1 tvg-id="France_32" tvg-name="Urban Hit Maroc" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/urbanhit/images/favicon.vnd.microsoft.icon" group-title="France",Urban Hit Maroc
+#EXTINF:-1 tvg-id="France_31" tvg-name="Urban Hit Maroc" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/urbanhit/images/favicon.vnd.microsoft.icon" group-title="France",Urban Hit Maroc
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://urbanhitrai.ice.infomaniak.ch/urbanhitrai.mp3
 
-#EXTINF:-1 tvg-id="France_33" tvg-name="Chante France 70's" tvg-logo="" group-title="France",Chante France 70's
+#EXTINF:-1 tvg-id="France_32" tvg-name="Chante France 70's" tvg-logo="" group-title="France",Chante France 70's
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.chantefrance.com/cf-70
 
-#EXTINF:-1 tvg-id="France_34" tvg-name="Jazz Radio Latin Jazz" tvg-logo="http://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="France",Jazz Radio Latin Jazz
+#EXTINF:-1 tvg-id="France_33" tvg-name="Jazz Radio Latin Jazz" tvg-logo="http://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="France",Jazz Radio Latin Jazz
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://jazz-wr09.ice.infomaniak.ch/jazz-wr09-128.mp3
 
-#EXTINF:-1 tvg-id="France_35" tvg-name="FIP Electro" tvg-logo="https://www.fip.fr/dist/favicons/logo-120.png" group-title="France",FIP Electro
+#EXTINF:-1 tvg-id="France_34" tvg-name="FIP Electro" tvg-logo="https://www.fip.fr/dist/favicons/logo-120.png" group-title="France",FIP Electro
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.radiofrance.fr/fipelectro-hifi.aac
 
-#EXTINF:-1 tvg-id="France_36" tvg-name="Sud Radio" tvg-logo="https://www.sudradio.fr/wp-content/uploads/2019/06/cropped-favicon-180x180.png" group-title="France",Sud Radio
+#EXTINF:-1 tvg-id="France_35" tvg-name="Sud Radio" tvg-logo="https://www.sudradio.fr/wp-content/uploads/2019/06/cropped-favicon-180x180.png" group-title="France",Sud Radio
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://ice.creacast.com/sudradio_aac
 
-#EXTINF:-1 tvg-id="France_37" tvg-name="B4B Deep House" tvg-logo="https://www.b4bradio.com/images/favicon.png" group-title="France",B4B Deep House
+#EXTINF:-1 tvg-id="France_36" tvg-name="B4B Deep House" tvg-logo="https://www.b4bradio.com/images/favicon.png" group-title="France",B4B Deep House
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://www.b4bradio.com/flux/deep-house.m3u
 
-#EXTINF:-1 tvg-id="France_38" tvg-name="RFI-Chinese" tvg-logo="" group-title="France",RFI-Chinese
+#EXTINF:-1 tvg-id="France_37" tvg-name="RFI-Chinese" tvg-logo="" group-title="France",RFI-Chinese
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://rfienchinois64k.ice.infomaniak.ch/rfienchinois-64.mp3
 
-#EXTINF:-1 tvg-id="France_39" tvg-name="Chante France Emotion" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France Emotion
+#EXTINF:-1 tvg-id="France_38" tvg-name="Chante France Emotion" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France Emotion
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.chantefrance.com/cf-emotion
 
-#EXTINF:-1 tvg-id="France_40" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" group-title="France",RTL
+#EXTINF:-1 tvg-id="France_39" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" group-title="France",RTL
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
 
-#EXTINF:-1 tvg-id="France_41" tvg-name="FIP Rock" tvg-logo="https://cdn.radiofrance.fr/s3/cruiser-production/2019/06/f5b944ca-9a21-4970-8eed-e711dac8ac15/200x200_fip-rock_ok.jpg" group-title="France",FIP Rock
+#EXTINF:-1 tvg-id="France_40" tvg-name="FIP Rock" tvg-logo="https://cdn.radiofrance.fr/s3/cruiser-production/2019/06/f5b944ca-9a21-4970-8eed-e711dac8ac15/200x200_fip-rock_ok.jpg" group-title="France",FIP Rock
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.radiofrance.fr/fiprock-hifi.aac
 
-#EXTINF:-1 tvg-id="France_42" tvg-name="Chante France 60's" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France 60's
+#EXTINF:-1 tvg-id="France_41" tvg-name="Chante France 60's" tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon" group-title="France",Chante France 60's
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.chantefrance.com/cf-60
 
-#EXTINF:-1 tvg-id="France_43" tvg-name="Alternative Radio" tvg-logo="" group-title="France",Alternative Radio
+#EXTINF:-1 tvg-id="France_42" tvg-name="Alternative Radio" tvg-logo="" group-title="France",Alternative Radio
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://www.radioking.com/play/alternative-radio-1
 
-#EXTINF:-1 tvg-id="France_44" tvg-name="Skyrock Klassics" tvg-logo="https://skyrock.fm/favicon.ico" group-title="France",Skyrock Klassics
+#EXTINF:-1 tvg-id="France_43" tvg-name="Skyrock Klassics" tvg-logo="https://skyrock.fm/favicon.ico" group-title="France",Skyrock Klassics
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://icecast.skyrock.net/s/klassiks_aac_64k?tvr_name=radiofr&tvr_section1=64aac
 
-#EXTINF:-1 tvg-id="France_45" tvg-name="PulsRadio Trance" tvg-logo="https://www.pulsradio.com/apple-icon-120x120.png" group-title="France",PulsRadio Trance
+#EXTINF:-1 tvg-id="France_44" tvg-name="PulsRadio Trance" tvg-logo="https://www.pulsradio.com/apple-icon-120x120.png" group-title="France",PulsRadio Trance
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://213.251.190.165/pulstranceHD.mp3
 
-#EXTINF:-1 tvg-id="France_46" tvg-name="Jazzradio.fr Jazz & Classique" tvg-logo="" group-title="France",Jazzradio.fr Jazz & Classique
+#EXTINF:-1 tvg-id="France_45" tvg-name="Jazzradio.fr Jazz & Classique" tvg-logo="" group-title="France",Jazzradio.fr Jazz & Classique
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://jazz-wr17.ice.infomaniak.ch/jazz-wr17-128.mp3
 
-#EXTINF:-1 tvg-id="France_47" tvg-name="FIP autour de l’électro" tvg-logo="http://www.fipradio.fr/dist/favicons/logo-120.png" group-title="France",FIP autour de l’électro
+#EXTINF:-1 tvg-id="France_46" tvg-name="FIP autour de l’électro" tvg-logo="http://www.fipradio.fr/dist/favicons/logo-120.png" group-title="France",FIP autour de l’électro
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://direct.fipradio.fr/live/fip-webradio8.mp3
 
-#EXTINF:-1 tvg-id="France_48" tvg-name="Generations Reggae" tvg-logo="https://generations.fr/apple-touch-icon-120x120.png" group-title="France",Generations Reggae
+#EXTINF:-1 tvg-id="France_47" tvg-name="Generations Reggae" tvg-logo="https://generations.fr/apple-touch-icon-120x120.png" group-title="France",Generations Reggae
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://generations-caraibes.ice.infomaniak.ch/generations-caraibes-high.mp3
 
-#EXTINF:-1 tvg-id="France_49" tvg-name="Algorythme Drum & Bass" tvg-logo="https://www.algorythmeradio.com/assets/images/icon-algo.ico" group-title="France",Algorythme Drum & Bass
+#EXTINF:-1 tvg-id="France_48" tvg-name="Algorythme Drum & Bass" tvg-logo="https://www.algorythmeradio.com/assets/images/icon-algo.ico" group-title="France",Algorythme Drum & Bass
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://radio9.pro-fhi.net/flux-endvtlna/stream
 
@@ -2053,13 +2053,13 @@ https://icy.unitedradio.it/um020.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://live.radioradicale.it/live.mp3
 
-#EXTINF:-1 tvg-id="Italy_22" tvg-name="Radio Kiss Kiss Hits" tvg-logo="https://kisskiss.it/wp-content/uploads/2021/03/cropped-favicon-kisskiss-180x180.png" group-title="Italy",Radio Kiss Kiss Hits
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://ice08.fluidstream.net/kk_hits.aac
-
-#EXTINF:-1 tvg-id="Italy_23" tvg-name="Radio 105 - HipHop & RnB" tvg-logo="" group-title="Italy",Radio 105 - HipHop & RnB
+#EXTINF:-1 tvg-id="Italy_22" tvg-name="Radio 105 - HipHop & RnB" tvg-logo="" group-title="Italy",Radio 105 - HipHop & RnB
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icy.unitedradio.it/105HipHopRnB.mp3
+
+#EXTINF:-1 tvg-id="Italy_23" tvg-name="Radio Kiss Kiss Hits" tvg-logo="https://kisskiss.it/wp-content/uploads/2021/03/cropped-favicon-kisskiss-180x180.png" group-title="Italy",Radio Kiss Kiss Hits
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://ice08.fluidstream.net/kk_hits.aac
 
 #EXTINF:-1 tvg-id="Italy_24" tvg-name="RMC Love Songs" tvg-logo="" group-title="Italy",RMC Love Songs
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -2554,13 +2554,13 @@ http://31.192.216.10/DANCE
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5
 
-#EXTINF:-1 tvg-id="Poland_9" tvg-name="Polskie Radio - Czwórka (Program 4) (AAC+)" tvg-logo="" group-title="Poland",Polskie Radio - Czwórka (Program 4) (AAC+)
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://stream3.polskieradio.pl:8956/;
-
-#EXTINF:-1 tvg-id="Poland_10" tvg-name="VOX FM" tvg-logo="https://www.voxfm.pl/apple-touch-icon.png" group-title="Poland",VOX FM
+#EXTINF:-1 tvg-id="Poland_9" tvg-name="VOX FM" tvg-logo="https://www.voxfm.pl/apple-touch-icon.png" group-title="Poland",VOX FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://www.emsoft.ct8.pl/inne/time.m3u?id=3990
+
+#EXTINF:-1 tvg-id="Poland_10" tvg-name="Polskie Radio - Czwórka (Program 4) (AAC+)" tvg-logo="" group-title="Poland",Polskie Radio - Czwórka (Program 4) (AAC+)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://stream3.polskieradio.pl:8956/;
 
 #EXTINF:-1 tvg-id="Poland_11" tvg-name="RMF 80s Disco" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" group-title="Poland",RMF 80s Disco
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -3269,157 +3269,153 @@ http://chanson.hostingradio.ru:8041/chanson128.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://dorognoe.hostingradio.ru:8000/dorognoe
 
-#EXTINF:-1 tvg-id="The Russian Federation_6" tvg-name="Вести FM" tvg-logo="" group-title="The Russian Federation",Вести FM
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://icecast.vgtrk.cdnvideo.ru/vestifm
-
-#EXTINF:-1 tvg-id="The Russian Federation_7" tvg-name="Европа плюс" tvg-logo="https://radiomap.eu/2015/images/icon-120.png" group-title="The Russian Federation",Европа плюс
+#EXTINF:-1 tvg-id="The Russian Federation_6" tvg-name="Европа плюс" tvg-logo="https://radiomap.eu/2015/images/icon-120.png" group-title="The Russian Federation",Европа плюс
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://ep128server.streamr.ru:8030/ep128
 
-#EXTINF:-1 tvg-id="The Russian Federation_8" tvg-name="Радио «Комсомольская Правда» | КП Россия" tvg-logo="" group-title="The Russian Federation",Радио «Комсомольская Правда» | КП Россия
+#EXTINF:-1 tvg-id="The Russian Federation_7" tvg-name="Радио «Комсомольская Правда» | КП Россия" tvg-logo="" group-title="The Russian Federation",Радио «Комсомольская Правда» | КП Россия
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3
 
-#EXTINF:-1 tvg-id="The Russian Federation_9" tvg-name="Русский Рок - Russian Rock" tvg-logo="" group-title="The Russian Federation",Русский Рок - Russian Rock
+#EXTINF:-1 tvg-id="The Russian Federation_8" tvg-name="Русский Рок - Russian Rock" tvg-logo="" group-title="The Russian Federation",Русский Рок - Russian Rock
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://rock.volna.top/RusRock
 
-#EXTINF:-1 tvg-id="The Russian Federation_10" tvg-name="Anon.FM" tvg-logo="https://icecast.anon.fm/favicon.png" group-title="The Russian Federation",Anon.FM
+#EXTINF:-1 tvg-id="The Russian Federation_9" tvg-name="Anon.FM" tvg-logo="https://icecast.anon.fm/favicon.png" group-title="The Russian Federation",Anon.FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://icecast.anon.fm/radio
 
-#EXTINF:-1 tvg-id="The Russian Federation_11" tvg-name="Nashe Radio" tvg-logo="https://www.nashe.ru/favicons/apple-touch-icon.png" group-title="The Russian Federation",Nashe Radio
+#EXTINF:-1 tvg-id="The Russian Federation_10" tvg-name="Nashe Radio" tvg-logo="https://www.nashe.ru/favicons/apple-touch-icon.png" group-title="The Russian Federation",Nashe Radio
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://nashe1.hostingradio.ru/nashe-128.mp3
 
-#EXTINF:-1 tvg-id="The Russian Federation_12" tvg-name="Радио Маяк (Radio Mayak)" tvg-logo="" group-title="The Russian Federation",Радио Маяк (Radio Mayak)
+#EXTINF:-1 tvg-id="The Russian Federation_11" tvg-name="Радио Маяк (Radio Mayak)" tvg-logo="" group-title="The Russian Federation",Радио Маяк (Radio Mayak)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps
 
-#EXTINF:-1 tvg-id="The Russian Federation_13" tvg-name="Радио Шансон - Radio Shanson" tvg-logo="" group-title="The Russian Federation",Радио Шансон - Radio Shanson
+#EXTINF:-1 tvg-id="The Russian Federation_12" tvg-name="Радио Шансон - Radio Shanson" tvg-logo="" group-title="The Russian Federation",Радио Шансон - Radio Shanson
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://chanson.hostingradio.ru:8041/chanson256.mp3
 
-#EXTINF:-1 tvg-id="The Russian Federation_14" tvg-name="Ретро ФМ" tvg-logo="" group-title="The Russian Federation",Ретро ФМ
+#EXTINF:-1 tvg-id="The Russian Federation_13" tvg-name="Ретро ФМ" tvg-logo="" group-title="The Russian Federation",Ретро ФМ
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://retroserver.streamr.ru:8043/retro128
 
-#EXTINF:-1 tvg-id="The Russian Federation_15" tvg-name="Русское Радио" tvg-logo="https://cdn.onlineradiobox.com/img/l/8/248.v10.png" group-title="The Russian Federation",Русское Радио
+#EXTINF:-1 tvg-id="The Russian Federation_14" tvg-name="Русское Радио" tvg-logo="https://cdn.onlineradiobox.com/img/l/8/248.v10.png" group-title="The Russian Federation",Русское Радио
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://rusradio.hostingradio.ru/rusradio96.aacp
 
-#EXTINF:-1 tvg-id="The Russian Federation_16" tvg-name="Наше Радио" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/76/%D0%9D%D0%90%D0%A8%D0%95_%D0%A0%D0%90%D0%94%D0%98%D0%9E.jpg" group-title="The Russian Federation",Наше Радио
+#EXTINF:-1 tvg-id="The Russian Federation_15" tvg-name="Наше Радио" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/76/%D0%9D%D0%90%D0%A8%D0%95_%D0%A0%D0%90%D0%94%D0%98%D0%9E.jpg" group-title="The Russian Federation",Наше Радио
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://nashe.streamr.ru/nashe-128.mp3
 
-#EXTINF:-1 tvg-id="The Russian Federation_17" tvg-name="Радио 7 на семи холмах" tvg-logo="" group-title="The Russian Federation",Радио 7 на семи холмах
+#EXTINF:-1 tvg-id="The Russian Federation_16" tvg-name="Радио 7 на семи холмах" tvg-logo="" group-title="The Russian Federation",Радио 7 на семи холмах
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://radio7server.streamr.ru:8040/radio7256.mp3
 
-#EXTINF:-1 tvg-id="The Russian Federation_18" tvg-name="Радио Книга" tvg-logo="https://radiokniga.com/rk.ico" group-title="The Russian Federation",Радио Книга
+#EXTINF:-1 tvg-id="The Russian Federation_17" tvg-name="Радио Книга" tvg-logo="https://radiokniga.com/rk.ico" group-title="The Russian Federation",Радио Книга
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://bookradio.hostingradio.ru:8069/fm
 
-#EXTINF:-1 tvg-id="The Russian Federation_19" tvg-name="РЕТРО ХИТ - RETRO HIT" tvg-logo="" group-title="The Russian Federation",РЕТРО ХИТ - RETRO HIT
+#EXTINF:-1 tvg-id="The Russian Federation_18" tvg-name="РЕТРО ХИТ - RETRO HIT" tvg-logo="" group-title="The Russian Federation",РЕТРО ХИТ - RETRO HIT
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://retro.volna.top/Retro
 
-#EXTINF:-1 tvg-id="The Russian Federation_20" tvg-name="Радио Рекорд Russian Mix" tvg-logo="http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="The Russian Federation",Радио Рекорд Russian Mix
+#EXTINF:-1 tvg-id="The Russian Federation_19" tvg-name="Радио Рекорд Russian Mix" tvg-logo="http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="The Russian Federation",Радио Рекорд Russian Mix
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://radiorecord.hostingradio.ru/rus96.aacp
 
-#EXTINF:-1 tvg-id="The Russian Federation_21" tvg-name="Mixadance FM" tvg-logo="http://www.mixadance.fm/apple-touch-icon.png" group-title="The Russian Federation",Mixadance FM
+#EXTINF:-1 tvg-id="The Russian Federation_20" tvg-name="Mixadance FM" tvg-logo="http://www.mixadance.fm/apple-touch-icon.png" group-title="The Russian Federation",Mixadance FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://stream.mixadance.fm/mixadance
 
-#EXTINF:-1 tvg-id="The Russian Federation_22" tvg-name="комерсант (Kommersant FM) 93.6 Moscow" tvg-logo="https://im.kommersant.ru/contentflex/images/favicons2020/apple-touch-icon-120.png" group-title="The Russian Federation",комерсант (Kommersant FM) 93.6 Moscow
+#EXTINF:-1 tvg-id="The Russian Federation_21" tvg-name="комерсант (Kommersant FM) 93.6 Moscow" tvg-logo="https://im.kommersant.ru/contentflex/images/favicons2020/apple-touch-icon-120.png" group-title="The Russian Federation",комерсант (Kommersant FM) 93.6 Moscow
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://kommersant77.hostingradio.ru:8016/kommersant64.mp3
 
-#EXTINF:-1 tvg-id="The Russian Federation_23" tvg-name="Говорит Москва" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/2/26/Govoritmsk_radio.jpeg/200px-Govoritmsk_radio.jpeg" group-title="The Russian Federation",Говорит Москва
+#EXTINF:-1 tvg-id="The Russian Federation_22" tvg-name="Говорит Москва" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/2/26/Govoritmsk_radio.jpeg/200px-Govoritmsk_radio.jpeg" group-title="The Russian Federation",Говорит Москва
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://media.govoritmoskva.ru:8880/ru64.mp3
 
-#EXTINF:-1 tvg-id="The Russian Federation_24" tvg-name="Вести FM (AAC)" tvg-logo="" group-title="The Russian Federation",Вести FM (AAC)
+#EXTINF:-1 tvg-id="The Russian Federation_23" tvg-name="Вести FM (AAC)" tvg-logo="" group-title="The Russian Federation",Вести FM (AAC)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://icecast-vgtrk.cdnvideo.ru/vestifm_aac_32kbps
 
-#EXTINF:-1 tvg-id="The Russian Federation_25" tvg-name="Комсомольская правда" tvg-logo="https://radiokp.ru/modules/custom/dna_kpradio/modules/kp_favicon/img/favicon-194x194.png?v=1.1" group-title="The Russian Federation",Комсомольская правда
+#EXTINF:-1 tvg-id="The Russian Federation_24" tvg-name="Комсомольская правда" tvg-logo="https://radiokp.ru/modules/custom/dna_kpradio/modules/kp_favicon/img/favicon-194x194.png?v=1.1" group-title="The Russian Federation",Комсомольская правда
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://kpradio.hostingradio.ru:8000/64
 
-#EXTINF:-1 tvg-id="The Russian Federation_26" tvg-name="Радио России (Radio Russia)" tvg-logo="" group-title="The Russian Federation",Радио России (Radio Russia)
+#EXTINF:-1 tvg-id="The Russian Federation_25" tvg-name="Радио России (Radio Russia)" tvg-logo="" group-title="The Russian Federation",Радио России (Radio Russia)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps
 
-#EXTINF:-1 tvg-id="The Russian Federation_27" tvg-name="Юмор FM" tvg-logo="https://www.veseloeradio.ru/design/images/assets/img/icons/touch-icon-ipad.png" group-title="The Russian Federation",Юмор FM
+#EXTINF:-1 tvg-id="The Russian Federation_26" tvg-name="Юмор FM" tvg-logo="https://www.veseloeradio.ru/design/images/assets/img/icons/touch-icon-ipad.png" group-title="The Russian Federation",Юмор FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://pub0101.101.ru:8000/stream/air/aac/64/102
 
-#EXTINF:-1 tvg-id="The Russian Federation_28" tvg-name="вести фм (Vesti FM)" tvg-logo="" group-title="The Russian Federation",вести фм (Vesti FM)
+#EXTINF:-1 tvg-id="The Russian Federation_27" tvg-name="вести фм (Vesti FM)" tvg-logo="" group-title="The Russian Federation",вести фм (Vesti FM)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_64kbps
 
-#EXTINF:-1 tvg-id="The Russian Federation_29" tvg-name="Instrumental Jazz" tvg-logo="https://radiojazzfm.ru/favicons/apple-touch-icon.png" group-title="The Russian Federation",Instrumental Jazz
+#EXTINF:-1 tvg-id="The Russian Federation_28" tvg-name="Instrumental Jazz" tvg-logo="https://radiojazzfm.ru/favicons/apple-touch-icon.png" group-title="The Russian Federation",Instrumental Jazz
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://jfm1.hostingradio.ru:14536/ijstream.mp3
 
-#EXTINF:-1 tvg-id="The Russian Federation_30" tvg-name="Звезда" tvg-logo="" group-title="The Russian Federation",Звезда
+#EXTINF:-1 tvg-id="The Russian Federation_29" tvg-name="Звезда" tvg-logo="" group-title="The Russian Federation",Звезда
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://icecast-zvezda.mediacdn.ru/radio/zvezda/zvezda_128
 
-#EXTINF:-1 tvg-id="The Russian Federation_31" tvg-name="Русское Радио: Русский Рок" tvg-logo="" group-title="The Russian Federation",Русское Радио: Русский Рок
+#EXTINF:-1 tvg-id="The Russian Federation_30" tvg-name="Русское Радио: Русский Рок" tvg-logo="" group-title="The Russian Federation",Русское Радио: Русский Рок
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://rr-russkijrok.hostingradio.ru/russkijrok96.aacp.m3u
 
-#EXTINF:-1 tvg-id="The Russian Federation_32" tvg-name="Вести FM" tvg-logo="https://cdn-st1.smotrim.ru/smotrimru/i/favicon/apple-touch-icon-120x120.png" group-title="The Russian Federation",Вести FM
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://icecast-vgtrk.cdnvideo.ru/vestifm
-
-#EXTINF:-1 tvg-id="The Russian Federation_33" tvg-name="Ностальгия - Дорожное радио" tvg-logo="https://top-radio.ru/assets/image/radio/180/drnostalgy.png" group-title="The Russian Federation",Ностальгия - Дорожное радио
+#EXTINF:-1 tvg-id="The Russian Federation_31" tvg-name="Ностальгия - Дорожное радио" tvg-logo="https://top-radio.ru/assets/image/radio/180/drnostalgy.png" group-title="The Russian Federation",Ностальгия - Дорожное радио
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream1.hostingradio.ru:8010/19_mp3_128
 
-#EXTINF:-1 tvg-id="The Russian Federation_34" tvg-name="HIP HOP RADIO" tvg-logo="" group-title="The Russian Federation",HIP HOP RADIO
+#EXTINF:-1 tvg-id="The Russian Federation_32" tvg-name="HIP HOP RADIO" tvg-logo="" group-title="The Russian Federation",HIP HOP RADIO
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://tntradio.hostingradio.ru:8027/hhr128.mp3
 
-#EXTINF:-1 tvg-id="The Russian Federation_35" tvg-name="Питер FM - Санкт-Петербург 100.9 МГц" tvg-logo="" group-title="The Russian Federation",Питер FM - Санкт-Петербург 100.9 МГц
+#EXTINF:-1 tvg-id="The Russian Federation_33" tvg-name="Питер FM - Санкт-Петербург 100.9 МГц" tvg-logo="" group-title="The Russian Federation",Питер FM - Санкт-Петербург 100.9 МГц
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast-piterfm.cdnvideo.ru/piterfm
 
-#EXTINF:-1 tvg-id="The Russian Federation_36" tvg-name="Юмор ФМ" tvg-logo="" group-title="The Russian Federation",Юмор ФМ
+#EXTINF:-1 tvg-id="The Russian Federation_34" tvg-name="Юмор ФМ" tvg-logo="" group-title="The Russian Federation",Юмор ФМ
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://fed.fmplay.ru:8000/humor-32.aac
 
-#EXTINF:-1 tvg-id="The Russian Federation_37" tvg-name="Enigmatic 3 - Magnetic Chillout" tvg-logo="" group-title="The Russian Federation",Enigmatic 3 - Magnetic Chillout
+#EXTINF:-1 tvg-id="The Russian Federation_35" tvg-name="Enigmatic 3 - Magnetic Chillout" tvg-logo="" group-title="The Russian Federation",Enigmatic 3 - Magnetic Chillout
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://radio.enigmatic.su:8050/radio
 
-#EXTINF:-1 tvg-id="The Russian Federation_38" tvg-name="Маруся ФМ" tvg-logo="" group-title="The Russian Federation",Маруся ФМ
+#EXTINF:-1 tvg-id="The Russian Federation_36" tvg-name="Маруся ФМ" tvg-logo="" group-title="The Russian Federation",Маруся ФМ
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://listen.vdfm.ru:8000/marusya
 
-#EXTINF:-1 tvg-id="The Russian Federation_39" tvg-name="Радиостация Маяк Москва 128kbs" tvg-logo="" group-title="The Russian Federation",Радиостация Маяк Москва 128kbs
+#EXTINF:-1 tvg-id="The Russian Federation_37" tvg-name="Радиостация Маяк Москва 128kbs" tvg-logo="" group-title="The Russian Federation",Радиостация Маяк Москва 128kbs
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps
 
-#EXTINF:-1 tvg-id="The Russian Federation_40" tvg-name="Радио Рекорд Remix" tvg-logo="http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="The Russian Federation",Радио Рекорд Remix
+#EXTINF:-1 tvg-id="The Russian Federation_38" tvg-name="Радио Рекорд Remix" tvg-logo="http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="The Russian Federation",Радио Рекорд Remix
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://radiorecord.hostingradio.ru/rmx96.aacp
 
-#EXTINF:-1 tvg-id="The Russian Federation_41" tvg-name="Radio Caprice - Thrash Metal" tvg-logo="https://radcap.ru/apple-touch-icon.png" group-title="The Russian Federation",Radio Caprice - Thrash Metal
+#EXTINF:-1 tvg-id="The Russian Federation_39" tvg-name="Radio Caprice - Thrash Metal" tvg-logo="https://radcap.ru/apple-touch-icon.png" group-title="The Russian Federation",Radio Caprice - Thrash Metal
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://79.120.77.11:9101/
 
-#EXTINF:-1 tvg-id="The Russian Federation_42" tvg-name="Эхо online" tvg-logo="https://play-lh.googleusercontent.com/n0Ow7jTeHolJS_2-a1D66oWPqtAHPPfJfx_yHjg35qrzjxwAroDPjTdMAAJDEnYCFA" group-title="The Russian Federation",Эхо online
+#EXTINF:-1 tvg-id="The Russian Federation_40" tvg-name="Эхо online" tvg-logo="https://play-lh.googleusercontent.com/n0Ow7jTeHolJS_2-a1D66oWPqtAHPPfJfx_yHjg35qrzjxwAroDPjTdMAAJDEnYCFA" group-title="The Russian Federation",Эхо online
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://noasrv.caster.fm:10034/stream
 
-#EXTINF:-1 tvg-id="The Russian Federation_43" tvg-name="Радио Рекорд Нафталин FM" tvg-logo="http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="The Russian Federation",Радио Рекорд Нафталин FM
+#EXTINF:-1 tvg-id="The Russian Federation_41" tvg-name="Радио Рекорд Нафталин FM" tvg-logo="http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="The Russian Federation",Радио Рекорд Нафталин FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://radiorecord.hostingradio.ru/naft96.aacp
+
+#EXTINF:-1 tvg-id="The Russian Federation_42" tvg-name="Русское Радио" tvg-logo="" group-title="The Russian Federation",Русское Радио
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://rusradio.hostingradio.ru/rusradio128.mp3
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="The United Arab Emirates",The United Arab Emirates
 #EXTGRP:The United Arab Emirates
@@ -3455,6 +3451,10 @@ http://streaming.exclusive.radio/er/elvispresley/icecast.audio
 #EXTINF:-1 tvg-id="The United Arab Emirates_7" tvg-name="Exclusively Guns N’ Roses" tvg-logo="https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/05/11/127542/1/c300.png" group-title="The United Arab Emirates",Exclusively Guns N’ Roses
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://streaming.exclusive.radio/er/gunsnroses/icecast.audio
+
+#EXTINF:-1 tvg-id="The United Arab Emirates_8" tvg-name="sky news arabia radio" tvg-logo="https://skynewsarabia.com/apple-touch-icon-72x72.png" group-title="The United Arab Emirates",sky news arabia radio
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://stream.skynewsarabia.com/hls/sna.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="The United Kingdom Of Great Britain And Northern Ireland",The United Kingdom Of Great Britain And Northern Ireland
 #EXTGRP:The United Kingdom Of Great Britain And Northern Ireland
@@ -3649,13 +3649,13 @@ https://playerservices.streamtheworld.com/pls/977_80.m3u
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://playerservices.streamtheworld.com/pls/977_HITS.m3u
 
-#EXTINF:-1 tvg-id="The United States Of America_8" tvg-name="Frisky" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="The United States Of America",Frisky
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://stream2.friskyradio.com/frisky_mp3_hi
-
-#EXTINF:-1 tvg-id="The United States Of America_9" tvg-name="Classic Vinyl HD Opus" tvg-logo="https://icecast.walmradio.com:8443/classic.jpg" group-title="The United States Of America",Classic Vinyl HD Opus
+#EXTINF:-1 tvg-id="The United States Of America_8" tvg-name="Classic Vinyl HD Opus" tvg-logo="https://icecast.walmradio.com:8443/classic.jpg" group-title="The United States Of America",Classic Vinyl HD Opus
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://icecast.walmradio.com:8443/classic_opus
+
+#EXTINF:-1 tvg-id="The United States Of America_9" tvg-name="Frisky" tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="The United States Of America",Frisky
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://stream2.friskyradio.com/frisky_mp3_hi
 
 #EXTINF:-1 tvg-id="The United States Of America_10" tvg-name="Ambient Sleeping Pill" tvg-logo="" group-title="The United States Of America",Ambient Sleeping Pill
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -3953,13 +3953,13 @@ https://ais-sa5.cdnstream1.com/b42761_64mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://classicrock109.com/tunein/cr109hi.m3u
 
-#EXTINF:-1 tvg-id="The United States Of America_84" tvg-name="Your Classical - Peaceful Piano" tvg-logo="" group-title="The United States Of America",Your Classical - Peaceful Piano
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://peacefulpiano.stream.publicradio.org/peacefulpiano.mp3
-
-#EXTINF:-1 tvg-id="The United States Of America_85" tvg-name="Radio Paradise Rock Mix FLAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="The United States Of America",Radio Paradise Rock Mix FLAC
+#EXTINF:-1 tvg-id="The United States Of America_84" tvg-name="Radio Paradise Rock Mix FLAC" tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="The United States Of America",Radio Paradise Rock Mix FLAC
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://stream.radioparadise.com/rock-flac
+
+#EXTINF:-1 tvg-id="The United States Of America_85" tvg-name="Your Classical - Peaceful Piano" tvg-logo="" group-title="The United States Of America",Your Classical - Peaceful Piano
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://peacefulpiano.stream.publicradio.org/peacefulpiano.mp3
 
 #EXTINF:-1 tvg-id="The United States Of America_86" tvg-name="Indie X FM" tvg-logo="" group-title="The United States Of America",Indie X FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
