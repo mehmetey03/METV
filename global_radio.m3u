@@ -1392,13 +1392,13 @@ http://stream.laut.fm/deutschrap
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.sunshine-live.de/edm/mp3-192/stream.sunshine-live.de/
 
-#EXTINF:-1 tvg-id="Germany_58" tvg-name="Rock Antenne Heavy Metal" tvg-logo="https://cdn.onlineradiobox.com/img/l/1/34491.v5.png" group-title="Germany",Rock Antenne Heavy Metal
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://mp3channels.webradio.rockantenne.de/heavy-metal
-
-#EXTINF:-1 tvg-id="Germany_59" tvg-name="# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Charts Electronic Music EDM House Deep House Dance Music Techno & Hypertechno Top40 Latin Charts Reggaeton Urban HipHop Club & Party Radio - & LIVE DJ SETS" tvg-logo="https://i.ibb.co/jMmvLjz/TOP100-DJ-CHARTS-RADIO.png" group-title="Germany",# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Charts Electronic Music EDM House Deep House Dance Music Techno & Hypertechno Top40 Latin Charts Reggaeton Urban HipHop Club & Party Radio - & LIVE DJ SETS
+#EXTINF:-1 tvg-id="Germany_58" tvg-name="# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Charts Electronic Music EDM House Deep House Dance Music Techno & Hypertechno Top40 Latin Charts Reggaeton Urban HipHop Club & Party Radio - & LIVE DJ SETS" tvg-logo="https://i.ibb.co/jMmvLjz/TOP100-DJ-CHARTS-RADIO.png" group-title="Germany",# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Charts Electronic Music EDM House Deep House Dance Music Techno & Hypertechno Top40 Latin Charts Reggaeton Urban HipHop Club & Party Radio - & LIVE DJ SETS
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts
+
+#EXTINF:-1 tvg-id="Germany_59" tvg-name="Rock Antenne Heavy Metal" tvg-logo="https://cdn.onlineradiobox.com/img/l/1/34491.v5.png" group-title="Germany",Rock Antenne Heavy Metal
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://mp3channels.webradio.rockantenne.de/heavy-metal
 
 #EXTINF:-1 tvg-id="Germany_60" tvg-name="Fritz" tvg-logo="http://www.fritz.de/content/dam/rbb/rbb/logos/touch/fritz-128.png" group-title="Germany",Fritz
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -3941,13 +3941,13 @@ https://streams.kpfa.org:8443/kpfa
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://www.181.fm/stream/pls/181-realcountry.m3u
 
-#EXTINF:-1 tvg-id="The United States Of America_81" tvg-name="Truckers Radio USA" tvg-logo="" group-title="The United States Of America",Truckers Radio USA
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://streamer.radio.co/s81d30349a/low
-
-#EXTINF:-1 tvg-id="The United States Of America_82" tvg-name="Comedy 104 - Radiostorm" tvg-logo="https://radiostorm.com/wp-content/uploads/2018/01/cropped-imgpsh_fullsize2-180x180.png" group-title="The United States Of America",Comedy 104 - Radiostorm
+#EXTINF:-1 tvg-id="The United States Of America_81" tvg-name="Comedy 104 - Radiostorm" tvg-logo="https://radiostorm.com/wp-content/uploads/2018/01/cropped-imgpsh_fullsize2-180x180.png" group-title="The United States Of America",Comedy 104 - Radiostorm
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://ais-sa5.cdnstream1.com/b42761_64mp3
+
+#EXTINF:-1 tvg-id="The United States Of America_82" tvg-name="Truckers Radio USA" tvg-logo="" group-title="The United States Of America",Truckers Radio USA
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://streamer.radio.co/s81d30349a/low
 
 #EXTINF:-1 tvg-id="The United States Of America_83" tvg-name="Classic Rock 109" tvg-logo="" group-title="The United States Of America",Classic Rock 109
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
