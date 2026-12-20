@@ -254,23 +254,27 @@ http://stream.zeno.fm/spqbxkqxdf9uv
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://listen.radioking.com/radio/1743/stream/125
 
-#EXTINF:-1 tvg-id="Bangladesh_5" tvg-name="Dhaka FM 90.4" tvg-logo="http://www.dhakafm904.com/assets/images/logo.png" group-title="Bangladesh",Dhaka FM 90.4
+#EXTINF:-1 tvg-id="Bangladesh_5" tvg-name="বাংলাদেশ বেতার ঢাকা ক" tvg-logo="null" group-title="Bangladesh",বাংলাদেশ বেতার ঢাকা ক
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://as1.digitalsynapsebd.com:8582/;
+
+#EXTINF:-1 tvg-id="Bangladesh_6" tvg-name="Dhaka FM 90.4" tvg-logo="http://www.dhakafm904.com/assets/images/logo.png" group-title="Bangladesh",Dhaka FM 90.4
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://118.179.219.244:8000/;?n=d70ecddb2aebf420177c
 
-#EXTINF:-1 tvg-id="Bangladesh_6" tvg-name="Peoples Radio 91.6 FM" tvg-logo="" group-title="Bangladesh",Peoples Radio 91.6 FM
+#EXTINF:-1 tvg-id="Bangladesh_7" tvg-name="Peoples Radio 91.6 FM" tvg-logo="" group-title="Bangladesh",Peoples Radio 91.6 FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://s3.myradiostream.com:14498/listen.mp3
 
-#EXTINF:-1 tvg-id="Bangladesh_7" tvg-name="বাংলাদেশ বেতার বানিজ্যিক কার্যক্রম" tvg-logo="null" group-title="Bangladesh",বাংলাদেশ বেতার বানিজ্যিক কার্যক্রম
+#EXTINF:-1 tvg-id="Bangladesh_8" tvg-name="বাংলাদেশ বেতার বানিজ্যিক কার্যক্রম" tvg-logo="null" group-title="Bangladesh",বাংলাদেশ বেতার বানিজ্যিক কার্যক্রম
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://as1.digitalsynapsebd.com:8741/;
 
-#EXTINF:-1 tvg-id="Bangladesh_8" tvg-name="Radio GoonGoon" tvg-logo="" group-title="Bangladesh",Radio GoonGoon
+#EXTINF:-1 tvg-id="Bangladesh_9" tvg-name="Radio GoonGoon" tvg-logo="" group-title="Bangladesh",Radio GoonGoon
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://audio.streamcast.xyz/listen/radiogoongoon/radio.mp3
 
-#EXTINF:-1 tvg-id="Bangladesh_9" tvg-name="Radio Vivid Voice" tvg-logo="" group-title="Bangladesh",Radio Vivid Voice
+#EXTINF:-1 tvg-id="Bangladesh_10" tvg-name="Radio Vivid Voice" tvg-logo="" group-title="Bangladesh",Radio Vivid Voice
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://stream.zeno.fm/xuin6ocdc2juv
 
@@ -307,10 +311,6 @@ http://icecast.vrtcdn.be/radio1-high.mp3
 #EXTINF:-1 tvg-id="Belgium_2" tvg-name="Bel RTL" tvg-logo="https://www.rtl.be/favicon.ico" group-title="Belgium",Bel RTL
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://belrtl.ice.infomaniak.ch/belrtl-mp3-192.mp3
-
-#EXTINF:-1 tvg-id="Belgium_3" tvg-name="Fun Radio" tvg-logo="http://www.funradio.be/wp-content/themes/rise/assets/img/fav/apple-touch-icon.png" group-title="Belgium",Fun Radio
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://statslive.infomaniak.ch/playlist/funradiobe/funradiobe-high.mp3/playlist.m3u
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Bolivarian Republic Of Venezuela",Bolivarian Republic Of Venezuela
 #EXTGRP:Bolivarian Republic Of Venezuela
@@ -1280,13 +1280,13 @@ http://streams.90s90s.de/techno/mp3-192/radiode/
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://1000oldies.stream.laut.fm/1000oldies?t302=2018-01-16_15-40-29&uuid=37780fea-d865-4439-9a4a-66f3ec1715a0
 
-#EXTINF:-1 tvg-id="Germany_30" tvg-name="Hit Radio FFH - Eurodance" tvg-logo="" group-title="Germany",Hit Radio FFH - Eurodance
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://streams.ffh.de/ffhchannels/mp3/hqeurodance.m3u
-
-#EXTINF:-1 tvg-id="Germany_31" tvg-name="- 0 N - 90s on Radio" tvg-logo="https://www.0nradio.com/logos/0n-90s_600x600.jpg" group-title="Germany",- 0 N - 90s on Radio
+#EXTINF:-1 tvg-id="Germany_30" tvg-name="- 0 N - 90s on Radio" tvg-logo="https://www.0nradio.com/logos/0n-90s_600x600.jpg" group-title="Germany",- 0 N - 90s on Radio
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://0n-90s.radionetz.de/0n-90s.mp3
+
+#EXTINF:-1 tvg-id="Germany_31" tvg-name="Hit Radio FFH - Eurodance" tvg-logo="" group-title="Germany",Hit Radio FFH - Eurodance
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://streams.ffh.de/ffhchannels/mp3/hqeurodance.m3u
 
 #EXTINF:-1 tvg-id="Germany_32" tvg-name="Bayern 3" tvg-logo="https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512" group-title="Germany",Bayern 3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1456,17 +1456,17 @@ http://icepool.silvacast.com/KLASSIK1.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://mp3channels.webradio.rockantenne.de/heavy-metal.aac
 
-#EXTINF:-1 tvg-id="Germany_74" tvg-name="ROCK ANTENNE Soft Rock" tvg-logo="" group-title="Germany",ROCK ANTENNE Soft Rock
+#EXTINF:-1 tvg-id="Germany_74" tvg-name="Absolut Relax" tvg-logo="https://cms.antenne-deutschland.de/api/media/file/relax-1.png?v=1769085004853" group-title="Germany",Absolut Relax
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://absolut-relax.live-sm.absolutradio.de/absolut-relax/stream/aacp?maxvbr=3
+
+#EXTINF:-1 tvg-id="Germany_75" tvg-name="ROCK ANTENNE Soft Rock" tvg-logo="" group-title="Germany",ROCK ANTENNE Soft Rock
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://www.rockantenne.de/webradio/channels/soft-rock.m3u
 
-#EXTINF:-1 tvg-id="Germany_75" tvg-name="WDR 2 Rhein und Ruhr" tvg-logo="https://www1.wdr.de/resources-v5.139.1/img/favicon/apple-touch-icon.png" group-title="Germany",WDR 2 Rhein und Ruhr
+#EXTINF:-1 tvg-id="Germany_76" tvg-name="WDR 2 Rhein und Ruhr" tvg-logo="https://www1.wdr.de/resources-v5.139.1/img/favicon/apple-touch-icon.png" group-title="Germany",WDR 2 Rhein und Ruhr
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://wdr-wdr2-rheinruhr.icecast.wdr.de/wdr/wdr2/rheinruhr/mp3/128/stream.mp3
-
-#EXTINF:-1 tvg-id="Germany_76" tvg-name="Absolut Relax" tvg-logo="https://cms.antenne-deutschland.de/api/media/file/relax-1.png?v=1769085004853" group-title="Germany",Absolut Relax
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://absolut-relax.live-sm.absolutradio.de/absolut-relax/stream/aacp?maxvbr=3
 
 #EXTINF:-1 tvg-id="Germany_77" tvg-name="Radio Bollerwagen" tvg-logo="https://www.radio.de/images/broadcasts/80/eb/100349/3/c300.png" group-title="Germany",Radio Bollerwagen
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1476,13 +1476,13 @@ https://ffn-stream19.radiohost.de/radiobollerwagen_mp3-192?ref=radioplayer&liste
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://streams.80s80s.de/soul/mp3-192/streams.80s80s.de/
 
-#EXTINF:-1 tvg-id="Germany_79" tvg-name="Technolovers ELECTRO HOUSE" tvg-logo="https://i.ibb.co/B4R6kNj/Electrohouse-tl.jpg" group-title="Germany",Technolovers ELECTRO HOUSE
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://stream.technolovers.fm/electro-house?ref=radiobrowser
-
-#EXTINF:-1 tvg-id="Germany_80" tvg-name="WDR4" tvg-logo="https://www1.wdr.de/radio/wdr4/wdrvier_logo104~_v-ARDAustauschformat.jpg" group-title="Germany",WDR4
+#EXTINF:-1 tvg-id="Germany_79" tvg-name="WDR4" tvg-logo="https://www1.wdr.de/radio/wdr4/wdrvier_logo104~_v-ARDAustauschformat.jpg" group-title="Germany",WDR4
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3
+
+#EXTINF:-1 tvg-id="Germany_80" tvg-name="Technolovers ELECTRO HOUSE" tvg-logo="https://i.ibb.co/B4R6kNj/Electrohouse-tl.jpg" group-title="Germany",Technolovers ELECTRO HOUSE
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://stream.technolovers.fm/electro-house?ref=radiobrowser
 
 #EXTINF:-1 tvg-id="Germany_81" tvg-name="bigFM Deutsch Rap" tvg-logo="http://cdn.bigfm.de/sites/all/themes/bigfm/favicon.ico" group-title="Germany",bigFM Deutsch Rap
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1495,6 +1495,10 @@ http://streams.80s80s.de/dm/mp3-192/streams.80s80s.de/
 #EXTINF:-1 tvg-id="Germany_83" tvg-name="OLDIE ANTENNE" tvg-logo="https://www.oldie-antenne.de/logos/oldie-antenne/apple-touch-icon.png" group-title="Germany",OLDIE ANTENNE
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer
+
+#EXTINF:-1 tvg-id="Germany_84" tvg-name="80s80s In The Mix" tvg-logo="" group-title="Germany",80s80s In The Mix
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://streams.80s80s.de/mix/mp3-192/streams.80s80s.de/play.m3u
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Greece",Greece
 #EXTGRP:Greece
@@ -1595,13 +1599,13 @@ http://stream.mercyradio.eu/kabare.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://oxygenmusic.hu:8443/oxygenthe80shits
 
-#EXTINF:-1 tvg-id="Hungary_3" tvg-name="Petőfi Rádió" tvg-logo="" group-title="Hungary",Petőfi Rádió
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://mr-stream.mediaconnect.hu/4737/mr2.aac
-
-#EXTINF:-1 tvg-id="Hungary_4" tvg-name="Retro Rádió" tvg-logo="https://retroradio.hu/wp-content/themes/retroradio/assets/dist/img/favicon/android-icon-192x192.png" group-title="Hungary",Retro Rádió
+#EXTINF:-1 tvg-id="Hungary_3" tvg-name="Retro Rádió" tvg-logo="https://retroradio.hu/wp-content/themes/retroradio/assets/dist/img/favicon/android-icon-192x192.png" group-title="Hungary",Retro Rádió
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://icast.connectmedia.hu/5001/live.mp3
+
+#EXTINF:-1 tvg-id="Hungary_4" tvg-name="Petőfi Rádió" tvg-logo="" group-title="Hungary",Petőfi Rádió
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://mr-stream.mediaconnect.hu/4737/mr2.aac
 
 #EXTINF:-1 tvg-id="Hungary_5" tvg-name="MegaDance Rádió" tvg-logo="" group-title="Hungary",MegaDance Rádió
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -3413,10 +3417,6 @@ https://noasrv.caster.fm:10034/stream
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://radiorecord.hostingradio.ru/naft96.aacp
 
-#EXTINF:-1 tvg-id="The Russian Federation_42" tvg-name="Русское Радио" tvg-logo="" group-title="The Russian Federation",Русское Радио
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://rusradio.hostingradio.ru/rusradio128.mp3
-
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="The United Arab Emirates",The United Arab Emirates
 #EXTGRP:The United Arab Emirates
 
@@ -3551,13 +3551,13 @@ http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.techno.fm/radio.mp3
 
-#EXTINF:-1 tvg-id="The United Kingdom Of Great Britain And Northern Ireland_23" tvg-name="LBC London (London stream) MP3" tvg-logo="http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="The United Kingdom Of Great Britain And Northern Ireland",LBC London (London stream) MP3
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://media-ice.musicradio.com/LBCLondonMP3Low
-
-#EXTINF:-1 tvg-id="The United Kingdom Of Great Britain And Northern Ireland_24" tvg-name="Radio X" tvg-logo="http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png" group-title="The United Kingdom Of Great Britain And Northern Ireland",Radio X
+#EXTINF:-1 tvg-id="The United Kingdom Of Great Britain And Northern Ireland_23" tvg-name="Radio X" tvg-logo="http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png" group-title="The United Kingdom Of Great Britain And Northern Ireland",Radio X
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://media-the.musicradio.com/RadioXUK
+
+#EXTINF:-1 tvg-id="The United Kingdom Of Great Britain And Northern Ireland_24" tvg-name="LBC London (London stream) MP3" tvg-logo="http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png" group-title="The United Kingdom Of Great Britain And Northern Ireland",LBC London (London stream) MP3
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://media-ice.musicradio.com/LBCLondonMP3Low
 
 #EXTINF:-1 tvg-id="The United Kingdom Of Great Britain And Northern Ireland_25" tvg-name="Different Drumz DnB Radio" tvg-logo="http://www.differentdrumz.co.uk/wp-content/uploads/fbrfg/apple-touch-icon-114x114.png" group-title="The United Kingdom Of Great Britain And Northern Ireland",Different Drumz DnB Radio
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -3893,13 +3893,13 @@ http://hydra.cdnstream.com/1540_128
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://provisioning.streamtheworld.com/pls/WBBRAMaac.m3u
 
-#EXTINF:-1 tvg-id="The United States Of America_69" tvg-name="181.FM - 80's HairBand" tvg-logo="http://www.181.fm/favicon.ico" group-title="The United States Of America",181.FM - 80's HairBand
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://www.181.fm/stream/pls/181-hairband.m3u
-
-#EXTINF:-1 tvg-id="The United States Of America_70" tvg-name="St Louis Classic Rock" tvg-logo="http://stlouisclassicrock.com/favicon.ico" group-title="The United States Of America",St Louis Classic Rock
+#EXTINF:-1 tvg-id="The United States Of America_69" tvg-name="St Louis Classic Rock" tvg-logo="http://stlouisclassicrock.com/favicon.ico" group-title="The United States Of America",St Louis Classic Rock
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://74.208.89.18:8000/SLCR_highdef.mp3;
+
+#EXTINF:-1 tvg-id="The United States Of America_70" tvg-name="181.FM - 80's HairBand" tvg-logo="http://www.181.fm/favicon.ico" group-title="The United States Of America",181.FM - 80's HairBand
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://www.181.fm/stream/pls/181-hairband.m3u
 
 #EXTINF:-1 tvg-id="The United States Of America_71" tvg-name="WSM 650 Nashville TN" tvg-logo="" group-title="The United States Of America",WSM 650 Nashville TN
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
