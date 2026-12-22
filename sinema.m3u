@@ -46,7 +46,11 @@ https://lord.mariuannastluisborg.autos/box2/index.m3u8?expires=1797465600&sig=1Y
 #EXTINF:-1 tvg-id="68" tvg-name="BS BOX OFFİCE 3" tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/bein-box-office-3-hd-buyuk.png" group-title="CANLI ▶ Sinema",BS BOX OFFİCE 3
 https://lord.mariuannastluisborg.autos/box3/index.m3u8?expires=1797465600&sig=1YeENt2c-PRzIWPpzyfqRg?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-id="67" tvg-name="Moviesmart Turk" tvg-logo="https://i.ibb.co/YDmkmpj/dsmartturk.png" group-title="CANLI ▶ Sinema",Moviesmart Turk
-https://lord.mariuannastluisborg.autos/mvturk/index.m3u8?expires=1797465600&sig=1YeENt2c-PRzIWPpzyfqRg?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+http://176.65.153.49:6002/play/a00b/index.m3u8
+#EXTINF:-1 group-title="-",MOVIE CLASSIC
+http://176.65.153.49:6002/play/a00a/index.m3u8
+#EXTINF:-1 group-title="-",DİZİSMART MAX
+http://176.65.153.49:6002/play/a00d/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.shutterstock.com/image-vector/movie-time-600nw-324455369.jpg" group-title="Sinema",PLAYSINEMA
 https://ip100.radyotelekomtv.com:3784/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://www.shutterstock.com/image-vector/movie-time-600nw-324455369.jpg" group-title="Sinema",SDMSINEMA
